@@ -87,7 +87,11 @@ def _scrivi(root, path, ns):
     tree = ET.ElementTree(root)
     ET.indent(tree, space='  ')
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    tree.write(path, encoding='utf-8', xml_declaration=True)
+    # File binario: cosi' i fine riga sono LF anche su Windows. Con il percorso,
+    # Windows scriverebbe CRLF e il peso mostrato nella pagina "Il progetto"
+    # sarebbe diverso da quello calcolato su GitHub (Linux).
+    with open(path, 'wb') as f:
+        tree.write(f, encoding='utf-8', xml_declaration=True)
 
 
 def valida(path, schema_file):

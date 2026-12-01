@@ -249,6 +249,11 @@ involontarie. Regole:
   `date.today()`: rispetta SOURCE_DATE_EPOCH, così due generazioni di prova
   con la stessa data sono confrontabili byte per byte. Dal 10/10/2026 la usa
   anche l'hook `hooks/colophon.py` (data «aggiornato il …» del footer).
+- se una pagina mostra il peso di un file generato, quel file va scritto con
+  fine riga LF su ogni sistema (in binario o con `newline="\n"`). Su Windows i
+  CRLF lo rendono più pesante: a dic. 2026 l'EAD3 risultava di 21 kB su
+  Windows e 20 su GitHub, e il golden test falliva.
+
 Verificato: generazioni con PYTHONHASHSEED diversi e stessa SOURCE_DATE_EPOCH
 producono una cartella build/ identica.
 
