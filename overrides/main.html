@@ -156,7 +156,7 @@
   </script>
   {% endif %}
 
-  {# ===== BreadcrumbList + entità (solo pagine interne) ===== #}
+  {# ===== BreadcrumbList (solo pagine interne) ===== #}
   {% if page and is_scheda %}
   <script type="application/ld+json">
   {
@@ -169,42 +169,9 @@
     ]
   }
   </script>
-  {% if sezione == 'documenti' %}
-  <!-- CreativeWork -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CreativeWork",
-    "name": "{{ t }}",
-    "description": "{{ d }}",
-    "url": "{{ page_url }}",
-    "inLanguage": "it",
-    "isPartOf": {"@type": "Collection", "name": "Archivio del Maoismo Italiano", "url": "{{ config.site_url }}"}
-  }
-  </script>
-  {% elif sezione == 'persone' %}
-  <!-- Person -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "{{ t }}",
-    "description": "{{ d }}",
-    "url": "{{ page_url }}"
-  }
-  </script>
-  {% elif sezione == 'organizzazioni' %}
-  <!-- Organization -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "{{ t }}",
-    "description": "{{ d }}",
-    "url": "{{ page_url }}"
-  }
-  </script>
-  {% endif %}
+  {# L'entita' della scheda (documento, persona, organizzazione) e' descritta
+     una volta sola, dal JSON-LD completo scritto dai generatori
+     (core/schema_generator.py): qui non va ripetuta. #}
   {% elif page and is_sezione %}
   <!-- BreadcrumbList a 2 livelli -->
   <script type="application/ld+json">

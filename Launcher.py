@@ -28,9 +28,9 @@ Nota: prima di rigenerare il sito, il Launcher esegue sempre la validazione
 di data/dati.xlsx (scripts/core/validator.py). Se la validazione fallisce,
 la pubblicazione viene bloccata, a meno di usare --skip-validation.
 
-Sequenza di generazione, speculare a .github/workflows/deploy.yml:
-    sync_assets -> persone -> org -> generatore -> argomenti -> galleria
-    -> mkdocs build -> controlla_sito (pagine, sitemap, JSON, link interni)
+Sequenza di generazione: le fasi di scripts/pipeline.py, le stesse usate da
+GitHub Actions (file statici, schede, percorsi, galleria, mkdocs build,
+copia di sitemap e JSON, controllo del sito).
 
 Dati in CSV e messaggio di commit: dopo la validazione ogni foglio di
 dati.xlsx viene esportato in data/export/*.csv (scripts/core/export_dati.py).
@@ -66,19 +66,16 @@ from scripts.core.export_dati import esporta_e_riepiloga
 from scripts.core.interfaccia import ErroreComando, Interfaccia
 from scripts.core.site_config import SITE_URL
 from scripts.core.validator import run_validation
+from scripts.pipeline import ENV_MKDOCS, FASI
 
 ROOT_DIR = Path(__file__).resolve().parent
-SCRIPTS_DIR = ROOT_DIR / "scripts"
-# Material for MkDocs stampa un lungo avviso su MkDocs 2.0: requirements.txt
-# blocca già mkdocs<2, quindi lo silenziamo.
-ENV_MKDOCS = {"NO_MKDOCS_2_WARNING": "true"}
 
 # Unici percorsi che il Launcher committa. Per pubblicare un nuovo file o una
 # nuova cartella in radice, aggiungerlo qui.
 PERCORSI_PUBBLICATI = [
     ".github", ".gitignore", ".gitattributes", ".nojekyll", ".python-version",
     "assets", "data", "overrides", "scripts",
-    "mkdocs.yml", "requirements.txt", "Launcher.py",
+    "mkdocs.yml", "requirements.txt", "requirements.lock", "Launcher.py",
     "README.md", "LICENSE", "DESIGN.md", "documentazione", "tests",
 ]
 
@@ -140,7 +137,7 @@ def verifica_dipendenze():
             if "git" in mancanti:
                 msg += " Installa git dal sito ufficiale."
             if [m for m in mancanti if m != "git"]:
-                msg += " Installa il resto con: pip install -r requirements.txt"
+                msg += " Installa il resto con: pip install -r requirements.lock"
             raise ErroreComando(msg)
         stato["dettaglio"] = f"Python {sys.version_info.major}.{sys.version_info.minor}"
     differenza = versione_python_diversa()
@@ -420,19 +417,6 @@ def invalida_cache(only=None, refresh_ia=None):
                 stato["dettaglio"] = ", ".join(refresh_ia)
 
 
-# Ordine: sync_assets per primo; persone/org PRIMA di generatore; argomenti
-# DOPO generatore (aggiorna la sitemap appena creata); galleria per ultima,
-# come in .github/workflows/deploy.yml.
-SCRIPT_GENERAZIONE = [
-    ("sync_assets.py", "File statici"),
-    ("persone.py", "Schede persone"),
-    ("org.py", "Schede organizzazioni"),
-    ("generatore.py", "Documenti, archivio, home"),
-    ("argomenti.py", "Percorsi tematici"),
-    ("galleria.py", "Galleria"),
-]
-
-
 def _avvisi_nuovi(prima):
     voci = esito.leggi_riepilogo()
     nuove = voci[prima:]
@@ -464,33 +448,25 @@ def svuota_cartelle_generate():
 def genera_sito():
     """Generazione completa in build/, mkdocs build in site/ e controllo finale."""
     ui.blocco("Generazione")
-    # Fasi numerate: pulizia + script + MkDocs + controllo.
-    totale = len(SCRIPT_GENERAZIONE) + 3
-    ui.contatore = (1, totale)
-    svuota_cartelle_generate()
-    voci_lette = 0
-    for i, (script, nome) in enumerate(SCRIPT_GENERAZIONE, start=2):
-        ui.contatore = (i, totale)
-        with ui.fase(nome) as stato:
-            try:
-                ui.esegui([sys.executable, script], cwd=SCRIPTS_DIR)
-            finally:
-                voci_lette, stato["dettaglio"] = _avvisi_nuovi(voci_lette)
-
-    # Costruzione del sito e controllo finale (pagine, sitemap, JSON, link
-    # interni): gli stessi controlli girano su GitHub Actions prima del
-    # deploy, ma qui un problema blocca la pubblicazione PRIMA del push.
-    ui.contatore = (totale - 1, totale)
-    with ui.fase("Costruzione del sito (MkDocs)"):
-        ui.esegui([sys.executable, "-m", "mkdocs", "build", "--quiet"], env=ENV_MKDOCS)
-    ui.contatore = (totale, totale)
-    with ui.fase("Controllo del sito") as stato:
-        uscita = ui.esegui([sys.executable, str(SCRIPTS_DIR / "controlla_sito.py"),
-                            str(ROOT_DIR / "site")])
-        m = re.search(r"Link interni: (\d+) controllati in (\d+) pagine", uscita)
-        if m:
-            stato["dettaglio"] = f"{m.group(2)} pagine · {m.group(1)} link"
-    ui.contatore = None
+    # Pulizia + fasi di scripts/pipeline.py (le stesse di GitHub Actions). Qui
+    # un problema blocca la pubblicazione PRIMA del push.
+    totale = len(FASI) + 1
+    try:
+        ui.contatore = (1, totale)
+        svuota_cartelle_generate()
+        voci_lette = 0
+        for i, fase in enumerate(FASI, start=2):
+            ui.contatore = (i, totale)
+            with ui.fase(fase.nome) as stato:
+                try:
+                    uscita = ui.esegui(fase.comando, cwd=fase.cartella, env=fase.ambiente)
+                finally:
+                    voci_lette, stato["dettaglio"] = _avvisi_nuovi(voci_lette)
+                m = re.search(r"Link interni: (\d+) controllati in (\d+) pagine", uscita)
+                if m:
+                    stato["dettaglio"] = f"{m.group(2)} pagine · {m.group(1)} link"
+    finally:
+        ui.contatore = None
 
     stampa_riepilogo_build(solo_se_presenti=True)
 

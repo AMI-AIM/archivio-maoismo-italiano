@@ -7,7 +7,7 @@ hide:
 ---
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Person", "name": "Osvaldo Pesce", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/persone/osvaldo-pesce/", "image": "/archivio-maoismo-italiano/immagini/profili/pesce.webp", "workExample": {"@type": "Thing", "name": "3 documenti nel catalogo AMI"}, "identifier": "AMI-P-003", "birthDate": "1938", "deathDate": "2021"}
+{"@context": "https://schema.org", "@type": "Person", "name": "Osvaldo Pesce", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/persone/osvaldo-pesce/", "image": "https://ami-aim.github.io/archivio-maoismo-italiano/immagini/profili/pesce.webp", "workExample": {"@type": "Thing", "name": "3 documenti nel catalogo AMI"}, "identifier": "AMI-P-003", "birthDate": "1938", "deathDate": "2021"}
 </script>
 
 <div class="soggetto-testata">

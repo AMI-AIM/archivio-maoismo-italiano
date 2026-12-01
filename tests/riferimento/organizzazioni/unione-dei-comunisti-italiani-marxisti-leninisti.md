@@ -7,7 +7,7 @@ hide:
 ---
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Organization", "name": "Unione dei Comunisti Italiani (marxisti-leninisti)", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/organizzazioni/unione-dei-comunisti-italiani-marxisti-leninisti/", "logo": "/archivio-maoismo-italiano/immagini/profili/logo-UCI.svg", "foundingDate": "1968", "additionalType": "Organization/Partito", "identifier": "AMI-O-014", "alternateName": ["UCI (m-l)", "UCI(m-l)"], "sameAs": ["https://www.wikidata.org/wiki/Q4004869", "https://viaf.org/viaf/1173147907501379210003"], "dissolutionDate": "1972"}
+{"@context": "https://schema.org", "@type": "Organization", "name": "Unione dei Comunisti Italiani (marxisti-leninisti)", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/organizzazioni/unione-dei-comunisti-italiani-marxisti-leninisti/", "logo": "https://ami-aim.github.io/archivio-maoismo-italiano/immagini/profili/logo-UCI.svg", "foundingDate": "1968", "additionalType": "Organization/Partito", "identifier": "AMI-O-014", "alternateName": ["UCI (m-l)", "UCI(m-l)"], "sameAs": ["https://www.wikidata.org/wiki/Q4004869", "https://viaf.org/viaf/1173147907501379210003"], "dissolutionDate": "1972"}
 </script>
 
 <div class="soggetto-testata">

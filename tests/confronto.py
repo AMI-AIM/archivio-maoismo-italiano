@@ -14,7 +14,8 @@ sitemap) con quelli salvati in tests/riferimento/.
 Uso:
     python -m tests.confronto              confronta (codice 1 se ci sono differenze)
     python -m tests.confronto --aggiorna   salva il risultato attuale come riferimento
-Dal Launcher: voce "Test automatici" del menu.
+Dal Launcher: voce "Test automatici" del menu. Gira anche su GitHub Actions: se ci
+sono differenze il sito non viene pubblicato.
 
 I file copiati tali e quali da assets/ (CSS, JS, font, immagini) non vengono
 confrontati: cambiano spesso per il design e non dipendono dal codice Python.
@@ -28,12 +29,13 @@ import sys
 import tempfile
 from pathlib import Path
 
+from scripts.pipeline import SCRIPT_GENERAZIONE
+
 ROOT = Path(__file__).resolve().parents[1]
 DATI_PROVA = ROOT / "tests" / "dati_prova.xlsx"
 RIFERIMENTO = ROOT / "tests" / "riferimento"
 ESTENSIONI = {".md", ".json", ".xml", ".txt"}
 DA_COPIARE = ["scripts", "assets", "overrides", "mkdocs.yml"]
-SCRIPT = ["sync_assets.py", "persone.py", "org.py", "generatore.py", "argomenti.py", "galleria.py"]
 # Data fissa (2 ottobre 2026) e ordine fisso: il risultato non cambia da un giorno all'altro.
 AMBIENTE = {"SOURCE_DATE_EPOCH": "1790899200", "PYTHONHASHSEED": "0",
             "PYTHONIOENCODING": "utf-8", "PYTHONUTF8": "1"}
@@ -56,7 +58,7 @@ def genera(cartella):
     (cartella / "data").mkdir()
     shutil.copy2(DATI_PROVA, cartella / "data" / "dati.xlsx")
     ambiente = {**os.environ, **AMBIENTE}
-    for script in SCRIPT:
+    for script, _ in SCRIPT_GENERAZIONE:
         r = subprocess.run([sys.executable, script], cwd=cartella / "scripts", env=ambiente,
                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         if r.returncode != 0:

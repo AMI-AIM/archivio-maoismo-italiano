@@ -33,12 +33,12 @@ Decisioni prese (set. 2026):
 - **Rosso brand = `#b71c1c`**, definito una sola volta come
   `--md-primary-fg-color` in `extra.css`; ovunque si usa la variabile.
   `palette.primary: red` di MkDocs resta solo per i componenti nativi del tema.
-Problema aperto (rinviato):
-- home.css ed extra.css definiscono ancora entrambi 11 selettori della home
-  (`.evidenza-band`, `.evidenza-card`, `.evidenza-grid`, `.evidenza-thumbnail`,
-  `.evidenza-titolo`, `.section-title`, `.home-column h2`, `.persona-date`…).
-  home.css arriva dopo nella cascata e prevale. Da consolidare in home.css,
-  con confronto visivo della home prima e dopo.
+Stili della home (consolidati a dic. 2026): stanno tutti in `home.css`, titoli
+di sezione, copertine in caricamento o in errore e date delle persone compresi.
+In `extra.css` restano solo le parti condivise: banner, righe di catalogo,
+avatar «a timbro» e anelli di focus. Non ridefinirvi classi della sola home.
+Verificato confrontando gli stili calcolati di tutti gli elementi della home,
+prima e dopo, a sei larghezze (da 375 a 1400px): nessuna differenza.
 
 ### 2.1 Scala tipografica unificata (token `--ami-font-size-*`)
 Definita in `extra.css` nel blocco `:root`. Material porta la radice a 20px
@@ -65,19 +65,19 @@ dei generatori (in passato sono stati rimossi molti selettori mai usati).
 - `getElementById` per gli elementi con id, `querySelector` per il resto:
   entrambi vanno bene, non è un debito da rimborsare.
 
-## 4. Pipeline duplicata Launcher / CI
-L'ordine degli script (`sync_assets → persone → org → generatore → argomenti → galleria`)
-e' replicato in `Launcher.py` e in `.github/workflows/deploy.yml`. Modificare
-entrambi sempre in coppia (oppure estrarre uno script unico invocato da entrambi).
+## 4. Pipeline unica: `scripts/pipeline.py` (dic. 2026)
+Le fasi (file statici, persone, organizzazioni, documenti, percorsi, galleria,
+MkDocs, copia di sitemap e JSON, controllo) sono elencate **solo** in `FASI` di
+`scripts/pipeline.py`. La usano:
+- il Launcher, che mostra ogni fase con la propria interfaccia;
+- GitHub Actions (`python scripts/pipeline.py`): nel log ogni fase è un gruppo
+  richiudibile, e quella che fallisce viene segnalata per nome;
+- `tests/confronto.py`, per le sole fasi di generazione.
 
-**Aggiornamento 29/09/2026 — scelta: mantenere la duplicazione.** Un modulo
-comune che invochi gli script funzionerebbe solo nel job di build, ma la CI ha
-step separati con fallimento selettivo per fase (utile nei log di Actions);
-inoltre la pipeline locale deve poter girare senza dipendenze da runner. La
-coppia Launcher/deploy.yml resta quindi intenzionale: ogni modifica all'ordine
-degli step va applicata a entrambi i file nello stesso commit. Il Launcher usa
-gia` `sys.executable` (niente hardcoding `python`), quindi l'unica regola
-operativa e' la coppia dei file.
+Per aggiungere o spostare una fase si modifica solo quel file. Supera la scelta
+del 29/09/2026 di tenere due elenchi separati: le fasi restano distinte nei log.
+La copia di sitemap, robots e JSON da `build/` a `site/`, prima solo su GitHub,
+ora avviene anche in locale: `site/` contiene la stessa sitemap pubblicata.
 
 ### Pubblicazione git del Launcher
 `git_sync_pubblicazione()` esegue `pull --rebase --autostash → add → commit → push`.
@@ -101,7 +101,7 @@ vuole un caso in `tests/test_formati.py` (c'è già quello che verifica che
 "12/25/1968" non venga letto come 25 dicembre).
 
 ## 6. Dipendenze Python
-Sorgente unica: `requirements.txt` (pandas, openpyxl, requests, Pillow, mkdocs,
+Dipendenze dirette: `requirements.txt` (pandas, openpyxl, requests, Pillow, mkdocs,
 mkdocs-material, lxml, rich), con intervalli di versione bloccati sulla major
 (04/10/2026). In particolare `mkdocs<2`: MkDocs 2.0 non è compatibile con
 Material for MkDocs. Per aggiornare una dipendenza alla major successiva,
@@ -113,7 +113,19 @@ ma le miniature non vengono prodotte. L'avatar `placeholder.webp` resta
 invece un asset statico in `assets/immagini/profili/`, copiato da
 `sync_assets.py`. `lxml` serve alla validazione XSD di EAD3/EAC-CPF
 (`core/ead_export.py`, schemi in `scripts/schemi/`).
-La CI installa da requirements.txt (`pip install -r`, deploy.yml).
+
+**Versioni esatte: `requirements.lock`** (dic. 2026), con tutte le dipendenze,
+dirette e indirette. Lo installano la CI e chi lavora in locale. La prima
+versione riprende i pacchetti del deploy riuscito del 29/10/2026. Contiene
+anche `colorama` e `tzdata`, quindi vale sia su Linux sia su Windows. Per
+aggiornarlo, in un ambiente virtuale nuovo e vuoto:
+1. `pip install -r requirements.txt`, poi `pip check`;
+2. copiare le righe di `pip freeze` in `requirements.lock`, lasciando
+   l'intestazione e controllando che `colorama` e `tzdata` ci siano ancora;
+3. lanciare i test e guardare il sito in locale, poi pubblicare.
+
+`tests/test_pipeline.py` controlla che le versioni siano esatte e che le
+dipendenze dirette ci siano tutte. Il lock non contiene hash dei pacchetti.
 
 ### Versione Python
 Unica fonte: il file `.python-version` nella radice (oggi **3.14**, la versione
@@ -198,8 +210,9 @@ di default, in minuscolo (`colonne='originali'` per averle come in Excel).
 Ogni problema riporta foglio, riga di Excel e colonna. Livelli: ERRORE
 (blocca), AVVISO, NOTA (informazione, es. nomi citati senza scheda, che per
 scelta restano senza link). Controlli principali:
-- tutti i fogli: presenza dei fogli e delle colonne attese
-  (`COLONNE_ATTESE`), testi provvisori (TODO, DA FARE, ??) fuori dalle date;
+- tutti i fogli: presenza dei fogli e di **tutte** le colonne, anche quelle che
+  il sito non mostra (`COLONNE_ATTESE`: eliminarne una è un ERRORE, una
+  colonna nuova non ancora in elenco è una NOTA), testi provvisori (TODO, DA FARE, ??) fuori dalle date;
 - Catalogo: ID unici e nel formato AMI-0001, titolo, tipo, livello, data
   riconoscibile, Data_normalizzata ISO e coerente con Data, URL di Internet
   Archive (e item non ripetuti), immagine per ogni percorso, nomi di autore
@@ -211,7 +224,15 @@ scelta restano senza link). Controlli principali:
 - Relazioni: ID esistenti, nome coerente con la scheda, ID mancante per
   entità che una scheda ce l'hanno, categoria ISAAR, formato delle date,
   relazioni ripetute;
-- Raccolta: codici ISAD ben formati e non ripetuti.
+- Raccolta: codici ISAD ben formati e non ripetuti;
+- controlli scientifici (dic. 2026), sempre AVVISI: segnalano un caso da
+  verificare, non un errore. Norma diversa da quelle ammesse (`NORME_AMMESSE`);
+  stesso codice Wikidata o VIAF su più record; nome senza scheda quasi uguale a
+  quello di una persona (`SOGLIA_NOMI_SIMILI`). Quest'ultimo non vale per le
+  organizzazioni: gruppi diversi hanno spesso nomi quasi identici.
+
+Le fonti per ora non si controllano: le regole arriveranno con i relativi campi.
+
 Se Persone o Organizzazioni hanno problemi strutturali, i controlli
 incrociati si saltano (eviterebbero centinaia di falsi allarmi).
 Solo controllo dei dati, senza generare nulla: `python -m scripts.core.validator`.
@@ -236,6 +257,9 @@ Gira dopo `mkdocs build`, sia nel Launcher (prima del push) sia su GitHub
 Actions (prima del deploy). Sono ERRORI, e bloccano la pubblicazione:
 - pagine principali o schede documento mancanti;
 - indirizzi della sitemap (build/sitemap.xml) senza pagina;
+- JSON-LD non valido, o schede di documenti, persone e organizzazioni che non
+  descrivono la propria entità esattamente una volta. Quella descrizione la
+  scrivono solo i generatori (`core/schema_generator.py`), non `main.html`;
 - documenti.json/soggetti.json illeggibili o con un numero di documenti
   diverso dal Catalogo;
 - link, immagini e srcset interni che puntano a file inesistenti, o che
@@ -250,8 +274,8 @@ pagina); corretto in `generatore.genera_sitemap`.
   mostra un menu; senza terminale (lancio da un altro programma) pubblica
   come prima. `interattivo()` usa `sys.stdin.isatty()`.
 - Struttura di `Launcher.py`: `prepara()` (dipendenze, validazione, export
-  CSV), `invalida_cache()`, `genera_sito()` (script, mkdocs build,
-  controlla_sito, riepilogo), `pubblica()` (riepilogo di ciò che cambia,
+  CSV), `invalida_cache()`, `genera_sito()` (fasi di
+  `scripts/pipeline.py`, riepilogo), `pubblica()` (riepilogo di ciò che cambia,
   conferma, pull/commit/push). `aggiorna()` le esegue in sequenza;
   `anteprima()` usa prepara(esporta=False) + genera_sito() + `mkdocs serve`
   su una porta libera; `solo_validazione()` non genera nulla.
@@ -303,7 +327,8 @@ variabile in schede.py (verificato: sito generato identico).
   `tests/_percorsi.py`). Si lanciano con
   `python -m unittest discover -s tests -t .` (anche su GitHub Actions,
   prima della validazione: se falliscono il deploy si ferma).
-- `tests/confronto.py` (golden test, solo locale, voce 6 del menu): genera
+- `tests/confronto.py` (golden test, voce 6 del menu e, da dic. 2026, anche
+  GitHub Actions: con differenze il sito non viene pubblicato): genera
   il sito da `tests/dati_prova.xlsx` in una cartella temporanea, con data e
   ordine fissi, e confronta i file .md/.json/.xml/.txt di build/ (esclusi
   quelli copiati tali e quali da assets/) con `tests/riferimento/`. Dopo una

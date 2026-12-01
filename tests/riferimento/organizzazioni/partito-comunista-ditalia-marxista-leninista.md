@@ -7,7 +7,7 @@ hide:
 ---
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Organization", "name": "Partito Comunista d'Italia (marxista-leninista)", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/organizzazioni/partito-comunista-ditalia-marxista-leninista/", "logo": "/archivio-maoismo-italiano/immagini/profili/logo-pcdi.svg", "foundingDate": "1966", "additionalType": "Organization/Partito", "identifier": "AMI-O-013", "alternateName": ["PCd'I (m-l)", "PCd'I(m-l)", "PCd'I (ml)"], "sameAs": ["https://www.wikidata.org/wiki/Q3896697", "https://viaf.org/viaf/308697440"], "dissolutionDate": "1991"}
+{"@context": "https://schema.org", "@type": "Organization", "name": "Partito Comunista d'Italia (marxista-leninista)", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/organizzazioni/partito-comunista-ditalia-marxista-leninista/", "logo": "https://ami-aim.github.io/archivio-maoismo-italiano/immagini/profili/logo-pcdi.svg", "foundingDate": "1966", "additionalType": "Organization/Partito", "identifier": "AMI-O-013", "alternateName": ["PCd'I (m-l)", "PCd'I(m-l)", "PCd'I (ml)"], "sameAs": ["https://www.wikidata.org/wiki/Q3896697", "https://viaf.org/viaf/308697440"], "dissolutionDate": "1991"}
 </script>
 
 <div class="soggetto-testata">

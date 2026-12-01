@@ -10,12 +10,14 @@ Cosa verifica
    pagina esistente (altrimenti i motori di ricerca trovano pagine inesistenti).
 3. JSON della ricerca: documenti.json e soggetti.json si leggono, e
    documenti.json contiene tanti documenti quante righe ha il Catalogo.
-4. Link e immagini interni: ogni href/src/srcset che punta al sito stesso
+4. Dati strutturati: ogni blocco JSON-LD si legge e ogni scheda (documento,
+   persona, organizzazione) descrive la propria entità una volta sola.
+5. Link e immagini interni: ogni href/src/srcset che punta al sito stesso
    deve portare a un file esistente. I link esterni (Internet Archive,
    Wikidata...) non vengono controllati qui: richiederebbero la rete.
 
 Esito (vedi core/esito.py): pagine mancanti, sitemap con indirizzi
-inesistenti, JSON rotti e link interni rotti sono ERRORI; il deploy su
+inesistenti, JSON o JSON-LD non validi e link interni rotti sono ERRORI; il deploy su
 GitHub si ferma e resta online la versione precedente del sito.
 
 Uso:
@@ -36,6 +38,7 @@ from core.dati import leggi_foglio  # noqa: E402
 from core.site_config import SITE_PATH, SITE_URL  # noqa: E402
 
 import json  # noqa: E402
+import re  # noqa: E402
 import xml.etree.ElementTree as ET  # noqa: E402
 from collections import defaultdict  # noqa: E402
 from html.parser import HTMLParser  # noqa: E402
@@ -46,6 +49,8 @@ BUILD_DIR = ROOT_DIR / "build"
 
 PAGINE_PRINCIPALI = ["", "documenti/", "persone/", "organizzazioni/", "argomenti/",
                      "galleria/", "progetto/", "404.html"]
+SEZIONI_CON_ENTITA = ("documenti", "persone", "organizzazioni")
+RE_JSON_LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL)
 MAX_ESEMPI = 8  # quanti esempi mostrare per ogni tipo di problema
 
 
@@ -149,6 +154,33 @@ def controlla_json(site_dir, n_documenti):
     print("JSON della ricerca: controllati")
 
 
+def controlla_json_ld(site_dir):
+    non_validi, entita_errate = [], []
+    n_schede = 0
+    for file_html in sorted(site_dir.rglob("*.html")):
+        parti = file_html.relative_to(site_dir).parts
+        pagina = "/".join(parti[:-1]) or parti[-1]
+        tipi = []
+        for testo in RE_JSON_LD.findall(file_html.read_text(encoding="utf-8", errors="replace")):
+            try:
+                tipi.append(json.loads(testo).get("@type"))
+            except (ValueError, AttributeError):
+                non_validi.append(pagina)
+        if len(parti) == 3 and parti[0] in SEZIONI_CON_ENTITA:
+            n_schede += 1
+            n_entita = sum(t != "BreadcrumbList" for t in tipi)
+            if n_entita != 1:
+                entita_errate.append(f"{pagina} ({n_entita})")
+    if non_validi:
+        esito.errore(f"JSON-LD non valido in {len(non_validi)} blocchi: "
+                     f"{', '.join(non_validi[:MAX_ESEMPI])}")
+    if entita_errate:
+        esito.errore(f"{len(entita_errate)} schede non hanno esattamente un'entità JSON-LD: "
+                     f"{', '.join(entita_errate[:MAX_ESEMPI])}")
+    print(f"Dati strutturati: {n_schede} schede controllate, "
+          f"{len(non_validi) + len(entita_errate)} problemi")
+
+
 def controlla_link(site_dir):
     rotti = defaultdict(set)  # destinazione -> pagine che la citano
     fuori_sito = defaultdict(set)
@@ -193,6 +225,7 @@ def main():
     n_documenti = controlla_pagine_attese(site_dir)
     controlla_sitemap(site_dir)
     controlla_json(site_dir, n_documenti)
+    controlla_json_ld(site_dir)
     controlla_link(site_dir)
     return 1 if esito.ci_sono_errori() else 0
 

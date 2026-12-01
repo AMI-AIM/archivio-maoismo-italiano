@@ -7,7 +7,7 @@ hide:
 ---
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Person", "name": "Mao Zedong", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/persone/mao-zedong/", "sameAs": ["https://www.wikidata.org/wiki/Q5816", "https://viaf.org/viaf/51699962"], "image": "/archivio-maoismo-italiano/immagini/profili/mao.webp", "workExample": {"@type": "Thing", "name": "5 documenti nel catalogo AMI"}, "identifier": "AMI-P-001", "alternateName": ["Mao Tse-tung", "Mao Tsetung", "Mao Tze-tung", "Mao Tse-dun", "Mao Ze-dun"], "birthDate": "1893", "deathDate": "1976"}
+{"@context": "https://schema.org", "@type": "Person", "name": "Mao Zedong", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/persone/mao-zedong/", "sameAs": ["https://www.wikidata.org/wiki/Q5816", "https://viaf.org/viaf/51699962"], "image": "https://ami-aim.github.io/archivio-maoismo-italiano/immagini/profili/mao.webp", "workExample": {"@type": "Thing", "name": "5 documenti nel catalogo AMI"}, "identifier": "AMI-P-001", "alternateName": ["Mao Tse-tung", "Mao Tsetung", "Mao Tze-tung", "Mao Tse-dun", "Mao Ze-dun"], "birthDate": "1893", "deathDate": "1976"}
 </script>
 
 <div class="soggetto-testata">

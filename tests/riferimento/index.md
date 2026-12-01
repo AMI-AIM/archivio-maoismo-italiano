@@ -178,10 +178,10 @@ hide:
 
       <div class="doc-row doc-row-persona">
         <div class="persona-avatar persona-avatar--3">
-          <span class="persona-iniziali">LP</span>
+          <span class="persona-iniziali">CD</span>
         </div>
         <div class="doc-contenuto">
-          <div class="doc-titolo"><a href="organizzazioni/lavoro-politico/">Lavoro Politico</a></div>
+          <div class="doc-titolo"><a href="organizzazioni/comitato-di-partito-di-catania-uci-m-l/">Comitato di Partito di Catania (UCI m-l)</a></div>
           <div class="doc-sommario">1 documento collegato</div>
         </div>
       </div>

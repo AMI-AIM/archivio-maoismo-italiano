@@ -6,7 +6,7 @@ from pathlib import Path
 import pandas as pd
 
 from tests import _percorsi  # noqa: F401
-from core.validator import COLONNE_ATTESE, ERRORE, AVVISO, valida
+from core.validator import AVVISO, COLONNE_ATTESE, ERRORE, NOTA, valida
 
 
 def riga(foglio, **valori):
@@ -44,6 +44,17 @@ def fogli_validi():
 
 
 class TestValidatore(unittest.TestCase):
+    def valida_con_colonne(self, scegli_colonne):
+        """Valida dati corretti, con le colonne restituite da scegli_colonne(foglio, attese)."""
+        with tempfile.TemporaryDirectory() as tmp:
+            percorso = Path(tmp) / "dati.xlsx"
+            with pd.ExcelWriter(percorso) as w:
+                for nome, righe in fogli_validi().items():
+                    colonne = scegli_colonne(nome, COLONNE_ATTESE[nome])
+                    pd.DataFrame(righe).reindex(columns=colonne).to_excel(
+                        w, sheet_name=nome, index=False)
+            return valida(percorso)
+
     def valida_fogli(self, fogli):
         with tempfile.TemporaryDirectory() as tmp:
             percorso = Path(tmp) / "dati.xlsx"
@@ -113,6 +124,59 @@ class TestValidatore(unittest.TestCase):
         fogli["Relazioni"][0]["Date"] = "196?-1976"
         r = self.valida_fogli(fogli)
         self.assertEqual(self.messaggi(r, AVVISO), [])
+
+    def test_colonna_non_mostrata_eliminata_e_errore(self):
+        r = self.valida_con_colonne(
+            lambda foglio, attese: [c for c in attese if c != "Note_redazionali"])
+        errori = [e for e in self.messaggi(r, ERRORE) if "Note_redazionali" in e]
+        self.assertEqual(len(errori), 2, errori)  # Persone e Organizzazioni
+
+    def test_colonna_nuova_e_nota(self):
+        r = self.valida_con_colonne(
+            lambda foglio, attese: attese + (["Nuova"] if foglio == "Relazioni" else []))
+        self.assertEqual(self.messaggi(r, ERRORE), [])
+        self.assertEqual(self.messaggi(r, AVVISO), [])
+        self.assertTrue(any("Nuova" in n for n in self.messaggi(r, NOTA)))
+
+    def test_norma_non_prevista(self):
+        fogli = fogli_validi()
+        fogli["Persone"][0]["Norme"] = "ISAAR(CPF), 2a ed., 2004"
+        fogli["Organizzazioni"][0]["Norme"] = "ISAAR(CPF), 2a ed., 2005"
+        r = self.valida_fogli(fogli)
+        avvisi = self.messaggi(r, AVVISO)
+        self.assertTrue(r.valido)
+        self.assertEqual(len(avvisi), 1, avvisi)
+        self.assertIn("2005", avvisi[0])
+
+    def test_identificativo_ripetuto_tra_fogli(self):
+        fogli = fogli_validi()
+        fogli["Organizzazioni"][0]["Wikidata"] = "Q5816"  # lo stesso di Mao
+        r = self.valida_fogli(fogli)
+        avvisi = self.messaggi(r, AVVISO)
+        self.assertTrue(r.valido)
+        self.assertEqual(len(avvisi), 1, avvisi)
+        self.assertIn("Q5816", avvisi[0])
+
+    def test_nome_di_persona_quasi_uguale(self):
+        fogli = fogli_validi()
+        fogli["Persone"].append(riga("Persone", ID_autorita="AMI-P-002", Tipo_entita="Persona",
+                                     Nome="Dario Visintini"))
+        fogli["Catalogo"][0]["Persone_collegate"] = "Dario Visentini; Aldo Moro"
+        fogli["Relazioni"].append(riga("Relazioni", ID_relazione="AMI-R-002",
+                                       Entita_A="Dario Visentini", ID_entita_B="AMI-O-001",
+                                       Entita_B="Partito Comunista Cinese",
+                                       Relazione="membro di", Categoria_ISAAR="associativa"))
+        r = self.valida_fogli(fogli)
+        avvisi = self.messaggi(r, AVVISO)
+        self.assertTrue(r.valido)
+        self.assertEqual(len(avvisi), 2, avvisi)  # uno nel Catalogo, uno nelle Relazioni
+        self.assertTrue(all("quasi uguale a 'Dario Visintini'" in a for a in avvisi), avvisi)
+
+    def test_organizzazioni_simili_non_segnalate(self):
+        # Gruppi diversi hanno spesso nomi quasi identici.
+        fogli = fogli_validi()
+        fogli["Catalogo"][0]["Organizzazioni_collegate"] = "Partito Comunista Cileno"
+        self.assertEqual(self.messaggi(self.valida_fogli(fogli), AVVISO), [])
 
 
 if __name__ == "__main__":

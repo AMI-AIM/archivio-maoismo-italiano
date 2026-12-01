@@ -101,8 +101,11 @@ l'unico punto d'ingresso previsto: gli script in `scripts/` non vanno
 lanciati direttamente. Prima installazione delle dipendenze:
 
 ```
-pip install -r requirements.txt
+pip install -r requirements.lock
 ```
+
+`requirements.lock` contiene le versioni esatte usate anche da GitHub;
+`requirements.txt` elenca le dipendenze dirette e gli intervalli ammessi.
 
 ### Menu (doppio click su Launcher.py, oppure `python Launcher.py`)
 
@@ -145,8 +148,8 @@ toccare il resto.
 ```
 python -m scripts.core.validator    # solo validazione di dati.xlsx: errori, avvisi e note con foglio, riga e colonna
 python -m scripts.core.esito        # errori e avvisi dell'ultima generazione
-mkdocs build                        # costruisce il sito in site/ ...
-python scripts/controlla_sito.py    # ... e ne controlla pagine, sitemap, JSON e link interni
+python scripts/pipeline.py          # genera, costruisce e controlla il sito, come su GitHub
+python scripts/pipeline.py --elenco # elenco delle fasi (per lanciarne una: --fase NOME)
 ```
 
 Il Launcher esegue da solo validazione, costruzione e controllo prima di ogni
@@ -165,10 +168,12 @@ modifica ai dati. Sono due:
   il sito da un piccolo estratto fisso del catalogo (`tests/dati_prova.xlsx`,
   senza collegamenti a Internet Archive) e lo confronta con quello salvato in
   `tests/riferimento/`, mostrando le pagine cambiate. Se il cambiamento è
-  voluto (es. hai modificato come una scheda mostra le date) il Launcher
+  voluto (es. hai modificato come una scheda mostra le date, oppure
+  l'introduzione di `assets/progetto.md`, ripresa nella home) il Launcher
   chiede se aggiornare il riferimento (`python -m tests.confronto --aggiorna`);
   se non è voluto, hai trovato un effetto collaterale prima di pubblicarlo.
-  Gira solo in locale.
+  Gira anche su GitHub: se il riferimento non è aggiornato, il sito non
+  viene pubblicato. Usa la voce 6 prima di pubblicare queste modifiche.
 
 ### Cache di Internet Archive
 

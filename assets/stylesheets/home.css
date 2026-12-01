@@ -45,8 +45,8 @@ body:has(.banner-full) .md-content article h1:first-of-type {
    link diretto nel template generato (core/home.py), DOPO
    extra.css. Le regole banner-* base e responsive stanno in
    extra.css (sezione 6, unica fonte): qui restano solo gli
-   stili specifici della home (evidenza, colonne, placeholder
-   ricerca). Gli attributi style="..." del banner sono stati
+   stili specifici della home (evidenza, titoli, colonne,
+   copertine). Gli attributi style="..." del banner sono stati
    rimossi dal markup, quindi non servono piu' !important ne'
    selettori [style] per il banner.
 ------------------------------------------------------------ */
@@ -73,10 +73,24 @@ body:has(.banner-full) .md-content article h1:first-of-type {
 .evidenza-band .section-title {
   margin: 0 0 1.5rem 0;
 }
-/* Titolo di sezione: stesso ruolo di ".home-column h2" (--fs-xl) */
+/* Titoli di sezione della home: un solo ruolo (prima 26px nel band scuro e
+   21px nelle colonne, per lo stesso scopo). */
+.md-typeset .section-title,
+.md-typeset .home-column h2 {
+  font-size: var(--ami-font-size-xl);
+}
+/* Su fondo scuro: un gradino di peso in piu' (compensazione light-on-dark) */
+.md-typeset .evidenza-band .section-title {
+  font-weight: 800;
+  letter-spacing: 0;
+}
+@media (max-width: 768px) {
+  .md-typeset .section-title,
+  .md-typeset .home-column h2 {
+    font-size: var(--ami-font-size-lg);
+  }
+}
 .section-title {
-  font-size: var(--ami-font-size-xl); /* 24px */
-  font-weight: 600;
   display: block;
   color: var(--ami-su-colore);
   padding-bottom: 0.5rem;
@@ -100,6 +114,8 @@ body:has(.banner-full) .md-content article h1:first-of-type {
 
 /* Riga flex: larghezza card = larghezza copertina, spazi uniformi */
 .evidenza-grid {
+  /* Lo scatto del carosello si ferma col margine, non a filo. */
+  scroll-padding-inline: 1rem;
   display: flex;
   flex-wrap: nowrap;
   justify-content: space-between;
@@ -186,8 +202,10 @@ body:has(.banner-full) .md-content article h1:first-of-type {
 .evidenza-titolo {
   position: static;
   margin-top: 0.75rem;
-  font-size: var(--ami-font-size-sm); /* 14px */
+  font-family: var(--ami-font-text);
+  font-size: var(--ami-font-size-sm); /* 15px */
   font-weight: 500;
+  letter-spacing: 0.01em;
   line-height: var(--ami-line-height-snug);
   color: rgba(255, 255, 255, 0.92);
   text-align: center;
@@ -314,10 +332,55 @@ body:has(.banner-full) .md-content article h1:first-of-type {
 }
 
 /* ------------------------------------------------------------
-   SKELETON HOME: regole migrate in stylesheets/extra.css
-   (sezione "CONTESTI SPECIFICI - HOME"): grigio scuro #2b2b2b
-   solido, deciso dal manutentore per ridurre il contrasto.
+   COPERTINE IN CARICAMENTO O NON DISPONIBILI
+   Lo stile comune di .lazy-skeleton resta in extra.css.
 ------------------------------------------------------------ */
+/* Documenti in evidenza (home) */
+.evidenza-thumbnail .lazy-skeleton {
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: var(--ami-radius-md);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* Skeleton HOME: grigio scuro solido (no gradient/animazione), deciso dal
+   manutentore per ridurre il contrasto sulla home. Aggancio reale: la
+   classe .banner-content-home, presente SOLO nel banner della home
+   (generata in scripts/core/home.py) — stessa tecnica gia' usata per
+   .has-hero-search. Le pagine documento/galleria NON hanno il banner in
+   alto, quindi mantengono lo skeleton chiaro di default. Regole migrate
+   qui dall'inline di core/home.py; niente !important perche' nessun JS
+   applica piu' stili inline agli skeleton (vedi lazy-loading.js). */
+body:has(.banner-content-home) .lazy-skeleton {
+    background: var(--ami-notte-3);
+}
+
+/* --- Copertine in errore nelle card strette (home) -------------------- */
+/* L'immagine fallita resta nascosta anche qui: .evidenza-thumbnail-img
+   (home.css) aveva display:block !important e vinceva su
+   .lazy-img.lazy-error, lasciando un'immagine rotta che si prendeva meta'
+   della card. */
+.evidenza-thumbnail .lazy-img.lazy-error {
+  display: none !important;
+}
+
+/* --- Copertina non disponibile sulla fascia scura della home -----------
+   Il riquadro rosa con testo rosso (pensato per fondo chiaro) urtava sul
+   nero: qui diventa una "scheda vuota" in tono con la fascia. */
+.evidenza-thumbnail .lazy-skeleton.error-state {
+  padding: 0.6rem;
+  background: var(--ami-notte-2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: none;
+}
+.evidenza-thumbnail .lazy-skeleton.error-state::after {
+  content: 'Copertina non disponibile';
+  color: rgba(255, 255, 255, 0.62);
+  font-family: var(--ami-font-label);
+  font-size: var(--ami-font-size-xs);
+  font-weight: 500;
+  line-height: var(--ami-line-height-snug);
+}
 
 /* ------------------------------------------------------------
    LAYOUT HOME: recenti a piena larghezza SOPRA, poi due colonne 1:1
@@ -336,11 +399,10 @@ body:has(.banner-full) .md-content article h1:first-of-type {
   display: flex;
   flex-direction: column;
 }
-/* Titolo di sezione della home: stesso token di ".section-title" */
+/* Titolo di sezione della home: misura insieme a ".section-title" (sopra) */
 .home-column h2 {
   margin-top: 0;
   margin-bottom: 0.6rem;
-  font-size: var(--ami-font-size-lg); /* 20px */
   display: block;
   padding-bottom: 0.5rem;
   position: relative;
@@ -360,6 +422,10 @@ body:has(.banner-full) .md-content article h1:first-of-type {
   fill: currentColor;
   vertical-align: -0.15em;
   margin-right: 0.3rem;
+}
+.home-azione {
+  text-align: center;
+  margin-top: 1rem;
 }
 .home-column .recent-container {
   flex: 1;
@@ -401,10 +467,15 @@ body:has(.banner-full) .md-content article h1:first-of-type {
   align-items: baseline;
   gap: 0 0.45rem;
 }
+/* Date di vita: Fraunces corsivo (elegante, da libro), cifre tabulari */
 .persona-date {
-  font-size: var(--ami-font-size-sm); /* 14px */
-  color: var(--md-default-fg-color--light);
+  font-family: var(--ami-font-text);
+  font-size: var(--ami-font-size-sm); /* 15px */
   font-style: italic;
+  font-weight: var(--fw-text);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  color: var(--md-default-fg-color--light);
 }
 .persona-date + .doc-sommario::before {
   content: "·";
@@ -463,7 +534,6 @@ body:has(.banner-full) .md-content article h1:first-of-type {
   }
   .evidenza-band .section-title {
     margin: 0 0 1.2rem 0;
-    font-size: var(--ami-font-size-lg); /* 20px */
   }
   .evidenza-thumbnail {
     height: 200px;
@@ -516,9 +586,6 @@ body:has(.banner-full) .md-content article h1:first-of-type {
 }
 
 @media (max-width: 480px) {
-  .section-title {
-    font-size: var(--ami-font-size-md); /* 18px */
-  }
   .evidenza-thumbnail {
     height: 150px;
     max-height: 150px !important;

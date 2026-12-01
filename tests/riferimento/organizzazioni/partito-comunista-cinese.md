@@ -7,7 +7,7 @@ hide:
 ---
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Organization", "name": "Partito Comunista Cinese", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/organizzazioni/partito-comunista-cinese/", "logo": "/archivio-maoismo-italiano/immagini/profili/logo-pcc.svg", "foundingDate": "1921", "additionalType": "Organization/Partito", "identifier": "AMI-O-015", "alternateName": ["PCC", "P.C.C."], "sameAs": ["https://www.wikidata.org/wiki/Q17427", "https://viaf.org/viaf/132098431"]}
+{"@context": "https://schema.org", "@type": "Organization", "name": "Partito Comunista Cinese", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/organizzazioni/partito-comunista-cinese/", "logo": "https://ami-aim.github.io/archivio-maoismo-italiano/immagini/profili/logo-pcc.svg", "foundingDate": "1921", "additionalType": "Organization/Partito", "identifier": "AMI-O-015", "alternateName": ["PCC", "P.C.C."], "sameAs": ["https://www.wikidata.org/wiki/Q17427", "https://viaf.org/viaf/132098431"]}
 </script>
 
 <div class="soggetto-testata">

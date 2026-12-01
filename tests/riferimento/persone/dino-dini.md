@@ -7,7 +7,7 @@ hide:
 ---
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Person", "name": "Dino Dini", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/persone/dino-dini/", "image": "/archivio-maoismo-italiano/immagini/profili/dino-dini.webp", "workExample": {"@type": "Thing", "name": "2 documenti nel catalogo AMI"}, "identifier": "AMI-P-007"}
+{"@context": "https://schema.org", "@type": "Person", "name": "Dino Dini", "url": "https://ami-aim.github.io/archivio-maoismo-italiano/persone/dino-dini/", "image": "https://ami-aim.github.io/archivio-maoismo-italiano/immagini/profili/dino-dini.webp", "workExample": {"@type": "Thing", "name": "2 documenti nel catalogo AMI"}, "identifier": "AMI-P-007"}
 </script>
 
 <div class="soggetto-testata">

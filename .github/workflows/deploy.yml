@@ -11,10 +11,6 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    env:
-      # Material for MkDocs stampa un lungo avviso su MkDocs 2.0 a ogni build:
-      # requirements.txt blocca già mkdocs<2, quindi lo silenziamo.
-      NO_MKDOCS_2_WARNING: "true"
 
     steps:
       - uses: actions/checkout@v4
@@ -29,7 +25,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/pip
-          key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.lock') }}
           restore-keys: |
             ${{ runner.os }}-pip-
 
@@ -41,14 +37,18 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-ami-cache-v2-
 
+      # Versioni esatte (dirette e indirette): vedi CONVENZIONI.md, §6.
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r requirements.lock
 
-      # Test di base del codice (date, validatore, messaggi di commit): se
-      # falliscono il sito non viene pubblicato. Il confronto col sito di
-      # riferimento (tests/confronto.py) gira solo in locale, dal Launcher.
+      # Se un test fallisce il sito non viene pubblicato.
       - name: Unit tests
         run: python -m unittest discover -s tests -t .
+
+      # Confronto col sito di riferimento. Se le differenze sono volute:
+      # python -m tests.confronto --aggiorna (o voce 6 del Launcher).
+      - name: Golden test
+        run: python -m tests.confronto
 
       - name: Validate data (dati.xlsx)
         run: |
@@ -59,51 +59,11 @@ jobs:
           sys.exit(0 if esito.get('success') else 1)
           "
 
-      - name: Sync static assets
-        run: python scripts/sync_assets.py
-
-      - name: Generate people pages
-        run: python scripts/persone.py
-
-      - name: Generate organization pages
-        run: python scripts/org.py
-
-      - name: Generate document schede
-        run: python scripts/generatore.py
-
-      - name: Generate topic pages
-        run: python scripts/argomenti.py
-
-      - name: Generate gallery
-        run: python scripts/galleria.py
-
-      - name: Build MkDocs
-        run: mkdocs build
-
-      - name: Force sitemap, robots and JSON into site/
-        run: |
-          echo "=== Copia forzata file SEO in site/ ==="
-          cp -f build/sitemap.xml site/sitemap.xml
-          cp -f build/sitemap.txt site/sitemap.txt
-          cp -f build/robots.txt site/robots.txt
-          cp -f build/documenti.json site/documenti.json
-          cp -f build/soggetti.json site/soggetti.json
-          echo "=== Verifica ==="
-          ls -la site/sitemap.xml site/sitemap.txt site/robots.txt
-          head -3 site/sitemap.xml
-          head -3 site/sitemap.txt
-          head -5 site/robots.txt
-
-      - name: Check generated site (pagine, sitemap, JSON, link interni)
-        run: python scripts/controlla_sito.py site
-
-      - name: Verify critical files
-        run: |
-          test -f site/sitemap.xml || { echo "ERRORE: sitemap.xml mancante"; exit 1; }
-          test -f site/sitemap.txt || { echo "ERRORE: sitemap.txt mancante"; exit 1; }
-          test -f site/robots.txt || { echo "ERRORE: robots.txt mancante"; exit 1; }
-          test -f site/index.html || { echo "ERRORE: index.html mancante"; exit 1; }
-          echo "Tutti i file critici presenti"
+      # Generazione, MkDocs, copia di sitemap e JSON, controllo del sito:
+      # le fasi sono elencate solo in scripts/pipeline.py, usato anche dal
+      # Launcher. Nel log ogni fase è un gruppo richiudibile.
+      - name: Build and check site
+        run: python scripts/pipeline.py
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3

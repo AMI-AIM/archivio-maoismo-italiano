@@ -21,7 +21,9 @@ Punto d'ingresso: run_validation(data_dir), usato da Launcher.py e da
 
 import os
 import re
+import unicodedata
 from collections import defaultdict
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from .dati import FOGLI_ATTESI, ErroreDati, fogli
@@ -34,20 +36,25 @@ ESTENSIONI_ARGOMENTI = (".webp", ".jpg", ".jpeg", ".png")  # come scripts/argome
 
 ERRORE, AVVISO, NOTA = "errore", "avviso", "nota"
 
-# Colonne che la pipeline legge: se una manca (es. rinominata per sbaglio)
-# le pagine perdono dati senza che nessuno se ne accorga -> ERRORE.
+# Tutte le colonne di dati.xlsx, comprese quelle che il sito non mostra: se
+# una manca (eliminata o rinominata per sbaglio) si perdono dati senza che
+# nessuno se ne accorga -> ERRORE. Per togliere una colonna di proposito va
+# tolta anche da qui; una colonna nuova va aggiunta (finché manca esce una NOTA).
 COLONNE_ATTESE = {
     "Catalogo": ["ID", "Livello", "Lingua", "Titolo", "Titolo_attribuito", "Organizzazione",
                  "Autore", "Editore", "Data", "Data_normalizzata", "Tipo", "Luogo", "Percorsi",
                  "Persone_collegate", "Organizzazioni_collegate", "Provenienza", "URL",
                  "Nome_file", "Nome_file_originale", "Nome_file_traduzione", "Consistenza",
                  "Descrizione"],
-    "Raccolta": ["Codice_ISAD", "Elemento", "Valore"],
-    "Persone": ["ID_autorita", "Tipo_entita", "Norme", "Nome", "Cognome", "Forme_varianti",
-                "Nascita", "Morte", "Immagine", "Biografia", "Wikidata", "VIAF"],
-    "Organizzazioni": ["ID_autorita", "Tipo_entita", "Norme", "Nome", "Forme_varianti",
-                       "Categoria", "Fondazione", "Scioglimento", "Immagine", "Storia",
-                       "Wikidata", "VIAF"],
+    "Raccolta": ["Codice_ISAD", "Elemento", "Valore", "Note"],
+    "Persone": ["ID_autorita", "Tipo_entita", "Norme", "Lingua_record", "Nome", "Cognome",
+                "Forme_varianti", "Nascita", "Morte", "Immagine", "Biografia", "Luoghi",
+                "Wikidata", "VIAF", "Stato_record", "Livello_dettaglio", "Data_redazione",
+                "Note_redazionali"],
+    "Organizzazioni": ["ID_autorita", "Tipo_entita", "Norme", "Lingua_record", "Nome",
+                       "Forme_varianti", "Categoria", "Fondazione", "Scioglimento",
+                       "Immagine", "Storia", "Luoghi", "Wikidata", "VIAF", "Stato_record",
+                       "Livello_dettaglio", "Data_redazione", "Note_redazionali"],
     "Relazioni": ["ID_relazione", "ID_entita_A", "Entita_A", "ID_entita_B", "Entita_B",
                   "Relazione", "Categoria_ISAAR", "Date"],
 }
@@ -58,6 +65,11 @@ TIPI_DOCUMENTO = {"libro", "opuscolo", "articolo", "manifesto", "foto", "fotogra
 LIVELLI = {"unità"}
 SI_NO = {"sì", "si", "no", ""}
 TIPI_ENTITA = {"Persone": {"persona"}, "Organizzazioni": {"ente"}}
+# Norme ammesse nei record d'autorità. Un anno diverso nasce di solito
+# trascinando la cella in Excel, che incrementa l'ultimo numero.
+NORME_AMMESSE = {"ISAAR(CPF), 2a ed., 2004"}
+# Da questa somiglianza in su (0-1) due nomi di persona sono "quasi uguali".
+SOGLIA_NOMI_SIMILI = 0.88
 CATEGORIE_ISAAR = {"gerarchica", "associativa", "temporale", "familiare"}
 
 RE_ID_DOC = re.compile(r"^AMI-\d{4,}$")
@@ -117,7 +129,12 @@ def _v(valore):
 def _controlla_colonne(r, nome, df):
     mancanti = [c for c in COLONNE_ATTESE.get(nome, []) if c not in df.columns]
     if mancanti:
-        r.errore(nome, f"colonne mancanti o rinominate: {', '.join(mancanti)}")
+        r.errore(nome, f"colonne mancanti, eliminate o rinominate: {', '.join(mancanti)}")
+    nuove = [c for c in df.columns
+             if c not in COLONNE_ATTESE.get(nome, []) and not c.startswith("Unnamed:")]
+    if nuove:
+        r.nota(nome, f"colonne nuove non ancora protette: {', '.join(nuove)} (aggiungile a "
+                     "COLONNE_ATTESE in scripts/core/validator.py)")
     return not mancanti
 
 
@@ -212,6 +229,11 @@ def _controlla_autorita(r, foglio, df):
                 r.errore(foglio, f"immagine '{immagine}' non trovata in assets/immagini/profili/ "
                                  "(sul sito apparirebbe un'immagine rotta)", riga, "Immagine")
 
+        norme = _v(row["Norme"])
+        if norme and norme not in NORME_AMMESSE:
+            r.avviso(foglio, f"norma '{norme}' non prevista (ammesse: "
+                             f"{'; '.join(sorted(NORME_AMMESSE))})", riga, "Norme")
+
         wikidata, viaf = _v(row["Wikidata"]), _v(row["VIAF"])
         if wikidata and not RE_WIKIDATA.match(wikidata):
             r.avviso(foglio, f"identificativo Wikidata '{wikidata}' non valido (atteso Q seguito da cifre)",
@@ -223,6 +245,70 @@ def _controlla_autorita(r, foglio, df):
         if variante in nomi and variante != nome:
             r.avviso(foglio, f"'{variante}' è sia il nome di una scheda sia una forma variante di '{nome}'")
     return nomi, varianti, per_id, ids
+
+
+def _controlla_identificativi(r, presenti):
+    """Stesso codice Wikidata o VIAF su più record, anche in fogli diversi."""
+    for colonna in ("Wikidata", "VIAF"):
+        visti = {}
+        for foglio in ("Persone", "Organizzazioni"):
+            if foglio not in presenti:
+                continue
+            for i, row in presenti[foglio].iterrows():
+                codice = _v(row[colonna])
+                if not codice:
+                    continue
+                if codice in visti:
+                    r.avviso(foglio, f"{colonna} {codice} è già usato per '{visti[codice]}': "
+                                     "verifica che identifichi entrambi i record",
+                             _riga(i), colonna)
+                else:
+                    visti[codice] = _v(row["Nome"])
+
+
+def _normalizza_nome(nome):
+    """Minuscole, senza accenti né punteggiatura: 'Calò' -> 'calo'."""
+    testo = unicodedata.normalize("NFKD", nome)
+    testo = "".join(c for c in testo if not unicodedata.combining(c)).casefold()
+    return " ".join(re.findall(r"\w+", testo))
+
+
+def _nome_simile(nome, persone):
+    """La persona con scheda dal nome più simile a `nome`, o None sotto la soglia.
+
+    Solo persone: i nomi delle organizzazioni si somigliano anche quando
+    indicano gruppi diversi (es. le varie «Organizzazione Comunista (m-l)»).
+    """
+    cercato = _normalizza_nome(nome)
+    punteggi = [(SequenceMatcher(None, cercato, _normalizza_nome(p)).ratio(), p)
+                for p in sorted(persone)]
+    punti, simile = max(punteggi, default=(0, None))
+    return simile if punti >= SOGLIA_NOMI_SIMILI else None
+
+
+def _controlla_nomi_simili(r, presenti, nomi, varianti):
+    """Nomi senza scheda quasi uguali a quello di una persona: possibile refuso."""
+    persone = {_v(n) for n in presenti["Persone"]["Nome"] if _v(n)}
+
+    def controlla(foglio, riga, colonna, nome):
+        if not nome or nome in nomi or nome in varianti:
+            return
+        simile = _nome_simile(nome, persone)
+        if simile:
+            r.avviso(foglio, f"'{nome}' è quasi uguale a '{simile}', che ha una scheda: "
+                             "refuso o persone diverse?", riga, colonna)
+
+    if "Catalogo" in presenti:
+        for colonna in ("Autore", "Persone_collegate"):
+            for i, valore in presenti["Catalogo"][colonna].items():
+                for nome in split_nomi(valore):
+                    controlla("Catalogo", _riga(i), colonna, nome)
+    if "Relazioni" in presenti:
+        for i, row in presenti["Relazioni"].iterrows():
+            for lato in ("A", "B"):
+                # Con l'ID la relazione è già collegata: il nome si controlla altrove.
+                if not _v(row[f"ID_entita_{lato}"]):
+                    controlla("Relazioni", _riga(i), f"Entita_{lato}", _v(row[f"Entita_{lato}"]))
 
 
 # ---------------------------------------------------------------------------
@@ -424,6 +510,9 @@ def valida(percorso_excel=None):
         _controlla_catalogo(r, presenti["Catalogo"], nomi, varianti, incrociati)
     if "Relazioni" in presenti and incrociati:
         _controlla_relazioni(r, presenti["Relazioni"], per_id, nomi, varianti)
+    _controlla_identificativi(r, presenti)
+    if incrociati:
+        _controlla_nomi_simili(r, presenti, nomi, varianti)
     if "Raccolta" in presenti:
         _controlla_raccolta(r, presenti["Raccolta"])
     for nome, df in presenti.items():

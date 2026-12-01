@@ -3,7 +3,7 @@ Generazione schema.org JSON-LD per migliorare ricercabilità.
 Aiuta Google a comprendere la struttura dei dati.
 """
 
-from core.site_config import SITE_URL
+from core.site_config import SITE_URL, url_assoluto
 
 
 class SchemaGenerator:
@@ -34,7 +34,7 @@ class SchemaGenerator:
         }
         
         if immagine_url:
-            schema["image"] = immagine_url
+            schema["image"] = url_assoluto(immagine_url)
         
         if biografia and biografia.strip():
             schema["description"] = biografia[:160]
@@ -75,7 +75,7 @@ class SchemaGenerator:
         }
         
         if immagine_url:
-            schema["logo"] = immagine_url
+            schema["logo"] = url_assoluto(immagine_url)
         
         if storia and storia.strip():
             schema["description"] = storia[:160]
@@ -95,8 +95,8 @@ class SchemaGenerator:
         """
         Schema per un documento d'archivio.
 
-        Usa "Article" per i tipi seriali (periodico, giornale, rivista,
-        articolo), "CreativeWork" per tutti gli altri: e' il tipo generico
+        Usa "PublicationIssue" per i fascicoli (periodico, giornale, rivista),
+        "Article" per gli articoli e "CreativeWork" per tutti gli altri: e' il tipo generico
         piu' corretto per opuscoli, manifesti, foto e materiali eterogenei
         che non hanno un equivalente schema.org piu' specifico.
 
@@ -122,10 +122,15 @@ class SchemaGenerator:
                 come Organization invece che Person
 
         Returns:
-            dict: Schema.org CreativeWork (o Article)
+            dict: Schema.org CreativeWork (o PublicationIssue, o Article)
         """
-        tipi_seriali = {'periodico', 'giornale', 'rivista', 'articolo'}
-        tipo_schema = 'Article' if tipo in tipi_seriali else 'CreativeWork'
+        tipi_schema = {
+            'periodico': 'PublicationIssue',
+            'giornale': 'PublicationIssue',
+            'rivista': 'PublicationIssue',
+            'articolo': 'Article',
+        }
+        tipo_schema = tipi_schema.get(tipo, 'CreativeWork')
 
         schema = {
             "@context": "https://schema.org",
@@ -166,6 +171,6 @@ class SchemaGenerator:
             schema["sameAs"] = url_ia
 
         if immagine_url:
-            schema["image"] = immagine_url
+            schema["image"] = url_assoluto(immagine_url)
 
         return schema

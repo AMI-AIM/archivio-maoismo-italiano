@@ -1029,8 +1029,7 @@ html.ami-drawer-aperto body {
 
 /* ------------------------------------------------------------
 12. OVERRIDE MOBILE — LOGO E BANNER
-(le regole delle "Documenti in evidenza" erano duplicati identici di quelle
-in home.css, che le definisce da sola: rimosse)
+(gli stili delle sezioni della home sono tutti in home.css)
 ------------------------------------------------------------ */
 @media (max-width: 768px) {
   .md-header__button.md-logo {
@@ -1049,60 +1048,6 @@ in home.css, che le definisce da sola: rimosse)
     height: 100% !important;
     object-fit: cover;
     object-position: center center;
-  }
-  /* Evidenza: scroll orizzontale, larghezza card = larghezza copertina */
-  .evidenza-grid {
-    justify-content: flex-start;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch !important;
-    padding: 0.6rem 1rem 0.6rem 1rem;
-    margin: -0.6rem -1rem 0;
-    gap: 1.25rem;
-  }
-  .evidenza-grid::-webkit-scrollbar {
-    display: none;
-  }
-  .evidenza-grid {
-    scrollbar-width: none;
-    -ms-overflow-style: none !important;
-  }
-  .evidenza-card {
-    flex: 0 0 auto;
-    scroll-snap-align: start;
-    min-width: 0;
-  }
-  .evidenza-band {
-    padding: 0.9rem 0 1rem;
-  }
-  .evidenza-band .section-title {
-    margin: 0 0 1.2rem 0;
-    font-size: var(--ami-font-size-lg);
-  }
-  .evidenza-thumbnail {
-    height: 200px;
-    max-height: 200px;
-    padding: 0;
-    background: transparent;
-  }
-  .evidenza-thumbnail-img {
-    height: 100%;
-    max-height: 200px;
-    width: auto;
-    max-width: none;
-    object-fit: contain;
-  }
-  .evidenza-titolo {
-    margin-top: 0.75rem;
-    font-size: var(--ami-font-size-sm);
-  }
-}
-@media (max-width: 600px) {
-  .evidenza-thumbnail {
-    height: 170px;
-    max-height: 170px;
-  }
-  .evidenza-thumbnail-img {
-    max-height: 170px;
   }
 }
 
@@ -1273,9 +1218,7 @@ body,
 .md-typeset h1,
 .md-typeset h2,
 .md-typeset h3,
-.md-typeset h4,
-.section-title,
-.home-column h2 {
+.md-typeset h4 {
   font-family: var(--ami-font-display);
   letter-spacing: var(--ami-tracking-tight);
   line-height: var(--ami-line-height-tight);
@@ -1286,9 +1229,7 @@ body,
   letter-spacing: var(--ami-tracking-tighter);
   color: var(--md-default-fg-color);
 }
-.md-typeset h2,
-.section-title,
-.home-column h2 {
+.md-typeset h2 {
   font-weight: var(--fw-heading);
 }
 .md-typeset h3 {
@@ -1296,23 +1237,6 @@ body,
 }
 .md-typeset h4 {
   font-weight: var(--fw-emph);
-}
-/* Titoli di sezione della home: un solo ruolo (prima 26px nel band scuro e
-   21px nelle colonne, per lo stesso scopo). */
-.md-typeset .section-title,
-.md-typeset .home-column h2 {
-  font-size: var(--ami-font-size-xl);
-}
-/* Su fondo scuro: un gradino di peso in piu' (compensazione light-on-dark) */
-.md-typeset .evidenza-band .section-title {
-  font-weight: 800;
-  letter-spacing: 0;
-}
-@media (max-width: 768px) {
-  .md-typeset .section-title,
-  .md-typeset .home-column h2 {
-    font-size: var(--ami-font-size-lg);
-  }
 }
 /* Galleria: i pesi/tracking dichiarati in galleria.css perdevano contro
    .md-typeset h1/h2. Si ripristina l'intento (numeri d'anno in Black) senza
@@ -1330,7 +1254,6 @@ body,
 .md-typeset .top-card-name,
 .md-typeset .people-card .people-name,
 .md-typeset .org-card .org-name,
-.evidenza-titolo,
 .hero-search-item-title-text {
   font-family: var(--ami-font-text);
   font-weight: var(--fw-emph);
@@ -1339,21 +1262,14 @@ body,
   font-size: var(--ami-font-size-md);
   line-height: var(--ami-line-height-snug);
 }
-/* Titolo su fondo scuro: piu' interlinea e un filo di tracking */
-.evidenza-titolo {
-  line-height: 1.4;
-  letter-spacing: 0.01em;
-}
 
 /* --- Date e metadati di riga: stessa famiglia del corpo, cifre
    tabulari cosi' le colonne si allineano. Il rosso e' l'unico segnale. --- */
 .md-typeset .doc-data,
-.persona-date,
 .risultato-data {
   font-variant-numeric: tabular-nums;
 }
-.md-typeset .doc-data,
-.persona-date {
+.md-typeset .doc-data {
   font-family: var(--ami-font-text);
   font-weight: var(--fw-emph);
   letter-spacing: 0;
@@ -1420,11 +1336,6 @@ body,
   font-size: var(--ami-font-size-base);
 }
 
-/* Date di vita: Fraunces corsivo (elegante, da libro) */
-.persona-date {
-  font-style: italic;
-  font-weight: var(--fw-text);
-}
 /* Courier Prime: metadati, testo trascritto, blocchi isolati di
 citazione (vedi documenti.css) e codice. Mai in riga con altro testo. */
 .md-typeset code,
@@ -1649,30 +1560,6 @@ html:not(.ami-js) .lazy-img[data-src] {
 /* Nota: i contesti doc-thumbnail / subject-avatar / archive-card non sono
    mai presenti nel markup generato (le card archivio usano .risultato-card,
    che non contiene skeleton) ed erano codice morto: rimossi. */
-
-/* ==========================================================================
-   CONTESTI SPECIFICI - HOME
-   ========================================================================== */
-
-/* Documenti in evidenza (home) */
-.evidenza-thumbnail .lazy-skeleton {
-    width: 100% !important;
-    height: 100% !important;
-    border-radius: var(--ami-radius-md);
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
-}
-
-/* Skeleton HOME: grigio scuro solido (no gradient/animazione), deciso dal
-   manutentore per ridurre il contrasto sulla home. Aggancio reale: la
-   classe .banner-content-home, presente SOLO nel banner della home
-   (generata in scripts/core/home.py) — stessa tecnica gia' usata per
-   .has-hero-search. Le pagine documento/galleria NON hanno il banner in
-   alto, quindi mantengono lo skeleton chiaro di default. Regole migrate
-   qui dall'inline di core/home.py; niente !important perche' nessun JS
-   applica piu' stili inline agli skeleton (vedi lazy-loading.js). */
-body:has(.banner-content-home) .lazy-skeleton {
-    background: var(--ami-notte-3);
-}
 
 /* ==========================================================================
    ERROR STATE
@@ -1964,22 +1851,6 @@ RESET ESTESO: elimina qualunque bordo/ombra residuo del tema
   border: 0 !important;
 }
 
-/* --- Copertine in errore nelle card strette (home) -------------------- */
-/* L'immagine fallita resta nascosta anche qui: .evidenza-thumbnail-img
-   (home.css) aveva display:block !important e vinceva su
-   .lazy-img.lazy-error, lasciando un'immagine rotta che si prendeva meta'
-   della card. */
-.evidenza-thumbnail .lazy-img.lazy-error {
-  display: none !important;
-}
-.evidenza-thumbnail .lazy-skeleton.error-state {
-  padding: 0.6rem;
-}
-.evidenza-thumbnail .lazy-skeleton.error-state::after {
-  font-size: var(--ami-font-size-xs);
-  line-height: var(--ami-line-height-snug);
-}
-
 /* ==========================================================================
    ADAPT + POLISH
    Target di tocco, centratura del contenuto, icone delle azioni,
@@ -2121,21 +1992,6 @@ RESET ESTESO: elimina qualunque bordo/ombra residuo del tema
   }
 }
 
-/* --- Copertina non disponibile sulla fascia scura della home -----------
-   Il riquadro rosa con testo rosso (pensato per fondo chiaro) urtava sul
-   nero: qui diventa una "scheda vuota" in tono con la fascia. */
-.evidenza-thumbnail .lazy-skeleton.error-state {
-  background: var(--ami-notte-2) !important;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: none;
-}
-.evidenza-thumbnail .lazy-skeleton.error-state::after {
-  content: 'Copertina non disponibile';
-  color: rgba(255, 255, 255, 0.62);
-  font-family: var(--ami-font-label);
-  font-weight: 500;
-}
-
 /* --- PAGINA 404 --------------------------------------------------------- */
 .ami-404 {
   max-width: 40rem;
@@ -2266,11 +2122,6 @@ RESET ESTESO: elimina qualunque bordo/ombra residuo del tema
   padding-right: 0.8rem;
 }
 
-/* Carosello "in evidenza": lo scatto si ferma col margine, non a filo. */
-.evidenza-grid {
-  scroll-padding-inline: 1rem;
-}
-
 /* Indici Persone/Organizzazioni: il contatore va a capo invece di uscire
    dal riquadro ("17 organiz…" a 390px). */
 .search-bar {
@@ -2304,10 +2155,6 @@ RESET ESTESO: elimina qualunque bordo/ombra residuo del tema
 .md-typeset .ami-vuoto {
   padding: 0.8rem 0;
   color: var(--md-default-fg-color--light);
-}
-.home-azione {
-  text-align: center;
-  margin-top: 1rem;
 }
 .md-typeset .percorso-intro {
   margin: 0.5rem 0 1rem;

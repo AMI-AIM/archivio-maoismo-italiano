@@ -9,7 +9,7 @@ import os
 import re
 from datetime import date, datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 _ROOT_DIR = Path(__file__).resolve().parents[2]
 _MKDOCS_CONFIG = _ROOT_DIR / "mkdocs.yml"
@@ -53,3 +53,9 @@ def site_url(path=""):
     """Restituisce un URL canonico, partendo da ``site_url`` di MkDocs."""
     suffix = str(path).lstrip("/")
     return f"{SITE_URL}/{suffix}" if suffix else SITE_URL
+
+
+def url_assoluto(indirizzo):
+    """Rende assoluto un indirizzo interno ("/archivio.../x.webp"); quelli già
+    assoluti restano uguali. Serve dove un percorso relativo non vale (JSON-LD)."""
+    return urljoin(f"{SITE_URL}/", indirizzo)
