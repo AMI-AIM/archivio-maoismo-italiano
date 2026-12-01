@@ -31,7 +31,7 @@
       </maintenanceevent>
       <maintenanceevent>
         <eventtype value="derived" />
-        <eventdatetime standarddatetime="2026-10-29">2026-10-29</eventdatetime>
+        <eventdatetime standarddatetime="2026-12-01">2026-12-01</eventdatetime>
         <agenttype value="machine" />
         <agent>scripts/core/ead_export.py</agent>
         <eventdescription>File generato automaticamente da data/dati.xlsx</eventdescription>
@@ -3122,8 +3122,8 @@
           <corpname identifier="AMI-O-025">
             <part>Movimento Studentesco</part>
           </corpname>
-          <persname>
-            <part>Dario Visentini</part>
+          <persname identifier="AMI-P-019">
+            <part>Dario Visintini</part>
           </persname>
           <geogname>
             <part>Trieste</part>
@@ -4609,7 +4609,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-03" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -4627,7 +4627,7 @@
             <part>Ugo Duse</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -4654,7 +4654,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-04" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -4684,7 +4684,7 @@
             <part>Giuseppe Regis</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -4711,7 +4711,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-05" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -4744,7 +4744,7 @@
             <part>Franco Molfese</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -4771,7 +4771,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-06" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -4795,7 +4795,7 @@
             <part>Mario Geymonat</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -4822,7 +4822,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-07-08" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -4843,7 +4843,7 @@
             <part>Mario Geymonat</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -4870,7 +4870,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-09" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -4891,7 +4891,7 @@
             <part>Mario Geymonat</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -4918,7 +4918,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-10" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -4939,7 +4939,7 @@
             <part>Mario Geymonat</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -4966,7 +4966,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-11" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -4987,7 +4987,7 @@
             <part>Mario Geymonat</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -5014,7 +5014,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-12" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -5032,7 +5032,7 @@
             <part>Ugo Duse</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -5059,7 +5059,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1965-01" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -5080,7 +5080,7 @@
             <part>Ugo Duse</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -5107,7 +5107,7 @@
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1965-04" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Livorno: Nuova Unità</p>
+          <p>Milano: Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -5128,7 +5128,7 @@
             <part>Vincenzo Misefari</part>
           </persname>
           <geogname>
-            <part>Livorno</part>
+            <part>Milano</part>
           </geogname>
           <genreform>
             <part>Periodico</part>
@@ -5205,7 +5205,7 @@
           <dao daotype="derived" href="https://archive.org/details/1985-documenti-del-iv-congresso" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
         <odd localtype="editore">
-          <p>Quaderni di Nuova Unità</p>
+          <p>Firenze: Quaderni di Nuova Unità</p>
         </odd>
         <acqinfo>
           <p>Centro Gramsci di Educazione</p>
@@ -5222,6 +5222,9 @@
           <persname identifier="AMI-P-002">
             <part>Fosco Dinucci</part>
           </persname>
+          <geogname>
+            <part>Firenze</part>
+          </geogname>
           <genreform>
             <part>Opuscolo</part>
           </genreform>
