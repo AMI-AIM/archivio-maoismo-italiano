@@ -548,6 +548,23 @@
       });
     });
 
+    // Testo che cambia sotto un clic (formato della citazione, lingua): il
+    // nuovo entra sfocato in 150ms (documenti.css, .is-entrata). Solo col
+    // puntatore: un clic da tastiera (Invio/Spazio) ha detail 0 e cambia
+    // subito. La classe si toglie a fine animazione, cosi' non riparte
+    // quando il pannello o il testo nascosto tornano visibili.
+    function entraTesto(el, event) {
+      el.classList.remove('is-entrata');
+      if (!event || event.detail === 0) return;
+      void el.offsetWidth;
+      el.classList.add('is-entrata');
+      el.addEventListener('animationend', function fine(e) {
+        if (e.target !== el) return;
+        el.classList.remove('is-entrata');
+        el.removeEventListener('animationend', fine);
+      });
+    }
+
     // ==========================================================
     // 3. TOGGLE BILINGUE
     // ==========================================================
@@ -560,13 +577,15 @@
       }
       
       buttons.forEach(function (button) {
-        button.addEventListener('click', function () {
+        button.addEventListener('click', function (event) {
           var lingua = this.dataset.lingua;
           buttons.forEach(function (b) {
             b.classList.toggle('lingua-btn--active', b === button);
           });
           contents.forEach(function (content) {
             content.hidden = content.dataset.linguaContent !== lingua;
+            if (content.hidden) content.classList.remove('is-entrata');
+            else entraTesto(content, event);
           });
         });
       });
@@ -625,12 +644,13 @@
       
       var tabs = panel.querySelectorAll('.citazione-tab');
       tabs.forEach(function (tab) {
-        tab.addEventListener('click', function () {
+        tab.addEventListener('click', function (event) {
           currentFormat = this.dataset.formato;
           if (!citations) {
             citations = buildCitations(payload);
           }
           renderFormat();
+          entraTesto(textElement, event);
         });
       });
       

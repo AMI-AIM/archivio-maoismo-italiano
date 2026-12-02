@@ -482,6 +482,21 @@ dichiarato come ".md-typeset h1.doc-title-large" (0,2,1).
   from { opacity: 0; }
 }
 
+/* Formato della citazione o lingua del testo cambiati col puntatore: il
+   testo nuovo entra sfocato in 150ms, come l'etichetta di "Copia" (la
+   classe la mette e la toglie il JS, solo per i clic del puntatore). Con
+   il movimento ridotto, sola dissolvenza. */
+.citazione-testo.is-entrata,
+.lingua-content.is-entrata {
+  animation: ami-etichetta-entra 150ms var(--ami-ease-out);
+}
+@media (prefers-reduced-motion: reduce) {
+  .citazione-testo.is-entrata,
+  .lingua-content.is-entrata {
+    animation-name: ami-etichetta-entra-ridotta;
+  }
+}
+
 .citazione-copia:hover {
   background: var(--md-primary-fg-color--dark);
 }

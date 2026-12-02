@@ -278,6 +278,19 @@
   if (!testo) return;
   var pannello = testo.parentNode;
   var schede = pannello.querySelector(".citazione-tabs");
+
+  // Formato cambiato col puntatore: il testo nuovo entra sfocato in 150ms
+  // (documenti.css, .is-entrata); da tastiera (detail 0) cambia subito.
+  // La classe si toglie a fine animazione.
+  function entraTesto(event) {
+    testo.classList.remove("is-entrata");
+    if (!event || event.detail === 0) return;
+    void testo.offsetWidth;
+    testo.classList.add("is-entrata");
+  }
+  testo.addEventListener("animationend", function (e) {
+    if (e.target === testo) testo.classList.remove("is-entrata");
+  });
   var pulsante = document.getElementById("progetto-citazione-copia");
 
   // Link da citare: <meta name="ami-permalink"> (overrides/main.html), cioe'
@@ -334,7 +347,10 @@
   if (schede) {
     schede.hidden = false;
     schede.querySelectorAll(".citazione-tab").forEach(function (b) {
-      b.addEventListener("click", function () { mostra(b.dataset.formato); });
+      b.addEventListener("click", function (event) {
+        mostra(b.dataset.formato);
+        entraTesto(event);
+      });
     });
   }
   mostra(corrente);

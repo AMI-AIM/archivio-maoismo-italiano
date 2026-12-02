@@ -3323,6 +3323,23 @@ input[type="search"]::-webkit-search-cancel-button {
   font-family: var(--ami-font-label);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
 }
+/* Il banner arriva anche 15 s dopo il caricamento: entra con una
+   dissolvenza di 200ms invece di apparire di colpo (comparsa occasionale),
+   anche con il movimento ridotto (!important: Material toglie ogni
+   transizione). La chiusura resta immediata. */
+#ia-status-banner {
+  transition: opacity 200ms var(--ami-ease-out);
+}
+@starting-style {
+  #ia-status-banner {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ia-status-banner {
+    transition: opacity 200ms var(--ami-ease-out) !important;
+  }
+}
 .ia-status-banner__inner {
   max-width: 1200px;
   margin: 0 auto;
@@ -3387,6 +3404,22 @@ input[type="search"]::-webkit-search-cancel-button {
   line-height: 1.4;
   color: var(--md-default-fg-color);
 }
+/* L'avviso entra con una dissolvenza di 200ms (comparsa occasionale),
+   anche con il movimento ridotto (!important: Material toglie ogni
+   transizione). */
+.ia-visore-avviso {
+  transition: opacity 200ms var(--ami-ease-out);
+}
+@starting-style {
+  .ia-visore-avviso {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ia-visore-avviso {
+    transition: opacity 200ms var(--ami-ease-out) !important;
+  }
+}
 .ia-visore-avviso__testo {
   flex: 1 1 18rem;
   margin: 0;
@@ -3422,11 +3455,19 @@ input[type="search"]::-webkit-search-cancel-button {
 }
 
 /* Visore guasto: l'iframe si chiude invece di lasciare ~500px di riquadro
-   grigio vuoto. */
+   grigio vuoto. Si richiude in 250ms (resta visibile fino alla fine), cosi'
+   il testo sotto sale invece di saltare di colpo: e' un evento raro, quindi
+   si accetta di animare l'altezza. La riapertura ("Riprova") e' immediata:
+   la transizione sta solo sullo stato guasto. Con il movimento ridotto
+   Material toglie la transizione e il riquadro scatta. */
 .embed-container--guasto .universal-embed {
   height: 0;
   min-height: 0;
   visibility: hidden;
+  transition:
+    height 250ms var(--ami-ease-out),
+    min-height 250ms var(--ami-ease-out),
+    visibility 0s linear 250ms;
 }
 .md-typeset .embed-container--guasto .embed-footer .fullscreen-btn {
   display: none;
