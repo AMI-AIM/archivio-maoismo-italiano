@@ -31,7 +31,7 @@
       </maintenanceevent>
       <maintenanceevent>
         <eventtype value="derived" />
-        <eventdatetime standarddatetime="2026-12-01">2026-12-01</eventdatetime>
+        <eventdatetime standarddatetime="2026-12-02">2026-12-02</eventdatetime>
         <agenttype value="machine" />
         <agent>scripts/core/ead_export.py</agent>
         <eventdescription>File generato automaticamente da data/dati.xlsx</eventdescription>
@@ -4608,6 +4608,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-03" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Primo numero del mensile "Nuova Unità", rivista marxista-leninista contraria alla politica del Partito Comunista Italiano. Il gruppo curatore della rivista costituirà, tra scissioni e fusioni, il Movimento Marxista-Leninista Italiano (1965) e successivamente il Partito Comunista d'Italia (marxista-leninista) (1966).</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 8, di cui le ultime due corrotte.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -4653,6 +4657,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-04" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno I, no. 2.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 8.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -4710,6 +4718,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-05" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno I, no. 3</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 8.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -4770,6 +4782,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-06" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno I, no. 4.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 8.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -4821,6 +4837,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-07-08" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno I, no. 5-6.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 12.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -4869,6 +4889,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-09" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno I, no. 7.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 12.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -4917,6 +4941,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-10" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno I, no. 8.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 12.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -4965,6 +4993,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-11" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno I, no. 9.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 12.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -5013,6 +5045,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-12" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno I, no. 10.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 12.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -5058,6 +5094,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1965-01" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno II, no. 1.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 16.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -5106,6 +5146,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1965-04" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Nuova Unità, anno II, no. 2.</p>
+          <p>Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it), pp. 8.</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Milano: Nuova Unità</p>
         </odd>
@@ -5154,6 +5198,16 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1978-iii-congresso-del-partito-comunista-d-italia-m-l" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Libro contenente gli atti del III Congresso del Partito Comunista d'Italia (marxista-leninista), tenutosi a Firenze tra il 21 e il 24 gennaio 1978. Il volume contiene:</p>
+          <p>• Appello ai lavoratori</p>
+          <p>• Messaggio del compagno Enver Hoxha a nome del Comitato Centrale del Partito del Lavoro d'Albania</p>
+          <p>• Rapporto del compagno Fosco Dinucci sull'attività del Comitato Centrale e del Partito</p>
+          <p>• Documento politico conclusivo del 3. Congesso</p>
+          <p>• Statuto del Partito Comunista d'Italia (marxista-leninista)</p>
+          <p>• Saluto dell'Unione della Gioventù Comunista d'Italia (marxista-leninista)</p>
+          <p>Volume pubblicato da Edizioni Gramsci, Firenze, pp. 131, 1978. Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it/).</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Firenze: Edizioni Gramsci</p>
         </odd>
@@ -5204,6 +5258,15 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1985-documenti-del-iv-congresso" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Opuscolo contenente gli atti del IV Congresso del Partito Comunista d'Italia (marxista-leninista), tenutosi a Roma tra il 21 e il 23 gennaio 1984. Il congresso si caratterizza per la sua pubblicità rispetto ai precedenti, permettendo la presenza delle delegazioni del Partito Comunista Italiano, Democrazia Proletaria e delle ambasciate della Repubblica Socialista di Cecoslovacchia e della Repubblica Popolare di Polonia. Il volume contiene:</p>
+          <p>• Presentazione</p>
+          <p>• Appello ai lavoratori</p>
+          <p>• Rapporto del compagno Fosco Dinucci</p>
+          <p>• Risoluzione politica conlcusiva</p>
+          <p>• Statuto</p>
+          <p>Volume pubblicato nella collana Quaderni di Nuova Unità, pp. 31, 1985. Restaurazione digitale di una scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it/).</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Firenze: Quaderni di Nuova Unità</p>
         </odd>
@@ -5248,6 +5311,10 @@
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/la-forza-di-essere-comunisti" linktitle="Riproduzione digitale su Internet Archive" />
         </did>
+        <scopecontent>
+          <p>Volume pubblicato in occasione del 65° anniversario della fondazione del Partito Comunista d'Italia (1921) e del 20° anniversario della fondazione del Partito Comunista d'Italia (marxista-leninista) (1966). In esso, il segretario del PCd'I(m-l), Fosco Dinucci, ripercorre gli anni di attività politica del partito, riportando una sorta di autobiografia politica.</p>
+          <p>Quaderni di Nuova Unità, Firenze, pp. 66, 1986. Scansione a cura del Centro Gramsci di Educazione (https://www.centrogramsci.it/)</p>
+        </scopecontent>
         <odd localtype="editore">
           <p>Firenze: Quaderni di Nuova Unità</p>
         </odd>
