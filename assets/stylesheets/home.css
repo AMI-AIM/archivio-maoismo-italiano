@@ -354,6 +354,9 @@ body:has(.banner-full) .md-content article h1:first-of-type {
 body:has(.banner-content-home) .lazy-skeleton {
     background: var(--ami-notte-3);
 }
+body:has(.banner-content-home) .lazy-skeleton::before {
+    content: none;
+}
 
 /* --- Copertine in errore nelle card strette (home) -------------------- */
 /* L'immagine fallita resta nascosta anche qui: .evidenza-thumbnail-img

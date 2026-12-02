@@ -102,7 +102,7 @@ vuole un caso in `tests/test_formati.py` (c'è già quello che verifica che
 
 ## 6. Dipendenze Python
 Dipendenze dirette: `requirements.txt` (pandas, openpyxl, requests, Pillow, mkdocs,
-mkdocs-material, lxml, rich), con intervalli di versione bloccati sulla major
+mkdocs-material, lxml, rich, rjsmin), con intervalli di versione bloccati sulla major
 (04/10/2026). In particolare `mkdocs<2`: MkDocs 2.0 non è compatibile con
 Material for MkDocs. Per aggiornare una dipendenza alla major successiva,
 alzare il limite e verificare il sito in locale prima di pubblicare.
@@ -112,7 +112,10 @@ scaricate da Internet Archive; se manca, la funzione degrada senza errori
 ma le miniature non vengono prodotte. L'avatar `placeholder.webp` resta
 invece un asset statico in `assets/immagini/profili/`, copiato da
 `sync_assets.py`. `lxml` serve alla validazione XSD di EAD3/EAC-CPF
-(`core/ead_export.py`, schemi in `scripts/schemi/`).
+(`core/ead_export.py`, schemi in `scripts/schemi/`). `rjsmin` (dic. 2026,
+senza dipendenze) comprime gli script di `site/javascripts/` a fine build
+(hook `scripts/hooks/minifica_css.py`): i sorgenti in `assets/` restano
+commentati. Se manca, gli script si pubblicano non compressi.
 
 **Versioni esatte: `requirements.lock`** (dic. 2026), con tutte le dipendenze,
 dirette e indirette. Lo installano la CI e chi lavora in locale. La prima
@@ -354,3 +357,27 @@ Catalogo.Livello, Catalogo.Titolo_attribuito e Relazioni.Categoria_ISAAR,
 righe 2-5000. I valori ammessi coincidono con quelli del validatore
 (`TIPI_DOCUMENTO`, `LIVELLI`, `SI_NO`, `CATEGORIE_ISAAR`): se si aggiunge un
 valore, aggiornare entrambi (in Excel: Dati > Convalida dati).
+
+## 21. Link permanente: w3id.org (dic. 2026)
+Le citazioni («Cita questo documento», «Come citare l'AMI») e i riferimenti
+nei file EAD3/EAC-CPF usano `site_config.permalink()`, con la base di
+`extra.ami_permalink` in `mkdocs.yml`. Se è vuoto si usa `site_url`. Il resto
+del sito (navigazione, sitemap, JSON-LD, Open Graph) usa sempre `site_url`.
+
+L'identificativo è `https://w3id.org/maoismo-italiano/`. Rimanda al sito con un
+302 e mantiene il resto del percorso, quindi
+`https://w3id.org/maoismo-italiano/documenti/AMI-0001/` porta alla scheda.
+Il file di regole inviato a w3id è conservato in
+`documentazione/w3id/ids/maoismo-italiano/.htaccess`.
+
+Per attivarlo, **solo dopo** che la pull request su
+github.com/perma-id/w3id.org è stata accettata e il reindirizzamento funziona:
+1. `curl -sI https://w3id.org/maoismo-italiano/documenti/AMI-0001/` deve
+   rispondere 302 con `location:` verso la scheda su github.io;
+2. in `mkdocs.yml`: `ami_permalink: "https://w3id.org/maoismo-italiano/"`;
+3. voce 6 del Launcher: accettare il nuovo riferimento (cambiano citazioni,
+   EAD3 ed EAC-CPF), poi pubblicare.
+
+Se il sito cambia indirizzo (dominio proprio, altro hosting), non si tocca
+`ami_permalink`: si aggiorna la destinazione nel file `.htaccess` di w3id, con
+una nuova pull request, e le citazioni già pubblicate continuano a funzionare.

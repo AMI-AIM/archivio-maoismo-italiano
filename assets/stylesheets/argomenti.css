@@ -57,7 +57,8 @@ come da CONVENZIONI.md (niente extra_css globale).
     max-width: none !important;
     object-fit: cover;
     object-position: center center;
-    transition: transform 250ms var(--ami-ease-out);
+    /* Stessa durata del sollevamento della card: un solo movimento */
+    transition: transform 200ms var(--ami-ease-out);
 }
 
 /* Argomento senza fotografia: copertina "a stampa", rosso inchiostro che

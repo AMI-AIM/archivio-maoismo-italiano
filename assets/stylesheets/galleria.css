@@ -27,7 +27,7 @@
   --gal-azione-ink: var(--ami-grafite);
   --gal-segnaposto: var(--md-code-bg-color);  /* fondo delle immagini in caricamento */
   --gal-notte: var(--ami-notte);              /* fondo del visualizzatore */
-  --gal-notte-skel: linear-gradient(90deg, var(--ami-notte-2) 25%, var(--ami-notte-3) 50%, var(--ami-notte-2) 75%);
+  --gal-notte-skel: linear-gradient(90deg, transparent, var(--ami-notte-3), transparent); /* fascia sopra --ami-notte-2 */
   --gal-su-scuro: var(--ami-su-colore);
   --gal-errore-su-scuro: var(--ami-su-colore-attenuato);
   --gal-gap: 14px;   /* sincronizzato con CARD_PAD in galleria.js */
@@ -125,7 +125,7 @@
   letter-spacing: var(--ami-tracking-wide);
   text-decoration: none;
   white-space: nowrap;
-  transition: color .15s ease, background-color .15s ease, border-color .15s ease;
+  transition: color .15s var(--ami-ease-out), background-color .15s var(--ami-ease-out), border-color .15s var(--ami-ease-out);
 }
 .galleria-timeline .timeline-link::before { content: none; }
 .galleria-timeline .timeline-link:hover {
@@ -234,17 +234,23 @@
   width: 100%;
   height: auto;
   background: var(--gal-segnaposto);
-  transition: transform .25s var(--ami-ease-out), filter .25s var(--ami-ease-out);
+  /* Solo transform: il ritocco di saturazione/contrasto (filter) quasi non
+     si vedeva e ridipingeva ogni foto per tutta la transizione. */
+  transition: transform .25s var(--ami-ease-out);
+}
+/* Le foto sono anche .lazy-img: ".ami-js .lazy-img" (extra.css), piu'
+   specifica, sostituiva la transizione con la sola dissolvenza e lo zoom
+   al passaggio scattava. Qui tutte e due. */
+.ami-js .galleria-img.lazy-img {
+  transition: transform .25s var(--ami-ease-out), opacity .2s var(--ami-ease-out);
 }
 .card-link:focus-visible .galleria-img {
   transform: scale(1.02);
-  filter: saturate(1.03) contrast(1.02);
 }
 /* Al passaggio solo con un puntatore vero (come le altre card) */
 @media (hover: hover) and (pointer: fine) {
   .card-link:hover .galleria-img {
     transform: scale(1.02);
-    filter: saturate(1.03) contrast(1.02);
   }
 }
 
@@ -397,10 +403,18 @@ html.no-js .galleria-wrapper .lazy-img { opacity: 1 !important; }
   overflow: hidden;
   background: var(--gal-notte);
 }
+/* Scintillio come .lazy-skeleton (extra.css): una fascia che scorre con
+   transform sopra il fondo fermo. */
 .galleria-lightbox.is-loading .lightbox-media {
+  background: var(--ami-notte-2);
+}
+.galleria-lightbox.is-loading .lightbox-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
   background: var(--gal-notte-skel);
-  background-size: 200% 100%;
   animation: skeleton-loading 1.5s linear infinite;
+  pointer-events: none;
 }
 
 .lightbox-img {
@@ -436,7 +450,9 @@ html.no-js .galleria-wrapper .lazy-img { opacity: 1 !important; }
 /* Con l'anteprima il segnaposto animato non serve */
 .galleria-lightbox.is-loading .lightbox-media:has(.lightbox-anteprima[src]) {
   background: var(--gal-notte);
-  animation: none;
+}
+.galleria-lightbox.is-loading .lightbox-media:has(.lightbox-anteprima[src])::before {
+  content: none;
 }
 .galleria-lightbox.is-error .lightbox-img { display: none; }
 .galleria-lightbox.is-error .lightbox-media::after {
@@ -758,13 +774,30 @@ html.no-js .galleria-wrapper .lazy-img { opacity: 1 !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* Movimento ridotto = meno movimento, non zero: restano dissolvenze e
-     cambi di colore; spariscono zoom, spostamenti e scorrimenti morbidi. */
+  /* Movimento ridotto = meno movimento, non zero: restano le dissolvenze;
+     spariscono zoom, spostamenti e scorrimenti morbidi. Material toglie ogni
+     transizione (transition: none !important su tutto): le dissolvenze qui
+     sotto tornano con !important. */
   .galleria-timeline .timeline-list { scroll-behavior: auto; }
-  .galleria-lightbox.is-loading .lightbox-media { animation: none; }
+  .galleria-lightbox.is-loading .lightbox-media { background: var(--ami-notte-3); }
+  .galleria-lightbox.is-loading .lightbox-media::before { content: none; }
   .card-link:hover .galleria-img,
   .card-link:focus-visible .galleria-img { transform: none; }
-  .galleria-timeline .timeline-link:hover { transform: none; }
+  .img-overlay,
+  .lightbox-img,
+  .lightbox-anteprima,
+  .lightbox-cite {
+    transition: opacity .2s var(--ami-ease-out) !important;
+  }
+  .galleria-lightbox {
+    transition:
+      opacity .15s var(--ami-ease-out),
+      overlay .15s allow-discrete,
+      display .15s allow-discrete !important;
+  }
+  .galleria-lightbox[open] {
+    transition-duration: .2s !important;
+  }
 }
 
 /* SFUMATURA FILA ANNI: spazio sotto la sfumatura, allineamento invariato */

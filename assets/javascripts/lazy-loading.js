@@ -101,9 +101,9 @@
         !img.previousElementSibling.classList.contains(CONFIG.skeletonClass)) {
       const skeleton = createSkeleton(img);
       img.parentNode.insertBefore(skeleton, img);
-      // Nascondi immagine finché non è caricata
+      // Nascondi immagine finché non è caricata (la dissolvenza è in
+      // extra.css, .ami-js .lazy-img)
       img.style.opacity = '0';
-      img.style.transition = `opacity ${CONFIG.fadeInDuration}ms var(--ami-ease-out)`;
     }
 
     attemptLoad(img, src, fallbackSrc, srcset, sizes);

@@ -23,8 +23,19 @@ def _read_site_url():
     return match.group(1).rstrip("/")
 
 
+def leggi_permalink(testo):
+    """Valore di extra.ami_permalink in un mkdocs.yml (senza "/" finale), o ''."""
+    match = re.search(r"^[ \t]+ami_permalink:[ \t]*[\"']?([^\"'\s#]*)", testo, re.MULTILINE)
+    valore = match.group(1).rstrip("/") if match else ""
+    if valore and not valore.startswith("https://"):
+        raise RuntimeError(f"ami_permalink in mkdocs.yml deve iniziare con https:// ({valore})")
+    return valore
+
+
 SITE_URL = _read_site_url()
 SITE_PATH = urlparse(SITE_URL).path.rstrip("/")
+# Base dei link permanenti (citazioni, EAD3/EAC-CPF): w3id.org se configurato.
+PERMALINK_URL = leggi_permalink(_MKDOCS_CONFIG.read_text(encoding="utf-8")) or SITE_URL
 
 
 def site_path(path=""):
@@ -53,6 +64,13 @@ def site_url(path=""):
     """Restituisce un URL canonico, partendo da ``site_url`` di MkDocs."""
     suffix = str(path).lstrip("/")
     return f"{SITE_URL}/{suffix}" if suffix else SITE_URL
+
+
+def permalink(path=""):
+    """Link permanente da citare: come site_url(), ma con la base di
+    extra.ami_permalink (w3id.org) quando e' impostata in mkdocs.yml."""
+    suffix = str(path).lstrip("/")
+    return f"{PERMALINK_URL}/{suffix}" if suffix else f"{PERMALINK_URL}/"
 
 
 def url_assoluto(indirizzo):

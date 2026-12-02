@@ -208,9 +208,12 @@
     var link = function () {
       return Array.prototype.slice.call(menu.querySelectorAll("a[href]"));
     };
-    trigger.addEventListener("click", function () {
+    trigger.addEventListener("click", function (event) {
       var aperta = !voce.classList.contains("is-open");
       chiudiTutte(voce);
+      // Aperto da tastiera (Invio/Spazio danno un click con detail 0):
+      // niente animazione, il menu compare subito (extra.css).
+      voce.classList.toggle("is-da-tastiera", event.detail === 0);
       impostaVoce(voce, aperta);
     });
 
@@ -218,6 +221,7 @@
       if (event.key === "ArrowDown") {
         event.preventDefault();
         chiudiTutte(voce);
+        voce.classList.add("is-da-tastiera");
         impostaVoce(voce, true);
         var primo = link()[0];
         if (primo) primo.focus();
@@ -276,12 +280,18 @@
   var schede = pannello.querySelector(".citazione-tabs");
   var pulsante = document.getElementById("progetto-citazione-copia");
 
-  var URL_AMI = "https://ami-aim.github.io/archivio-maoismo-italiano/";
+  // Link da citare: <meta name="ami-permalink"> (overrides/main.html), cioe'
+  // il link permanente di w3id.org se configurato in mkdocs.yml.
+  var meta = document.querySelector('meta[name="ami-permalink"]');
+  var URL_AMI = (meta && meta.content) || "https://ami-aim.github.io/archivio-maoismo-italiano/";
+  if (URL_AMI.slice(-1) !== "/") URL_AMI += "/";
   // A video l'URL va a capo solo dopo le "/" (non sul trattino di
   // "archivio-maoismo", che sembrerebbe una sillabazione); il testo
-  // copiato resta l'URL esatto.
-  var URL_HTML = '<span class="citazione-url"><span>https://</span><wbr>' +
-    '<span>ami-aim.github.io/</span><wbr><span>archivio-maoismo-italiano/</span></span>';
+  // copiato resta l'URL esatto. Stessa forma di raccolta.url_citazione_html.
+  var URL_HTML = '<span class="citazione-url"><span>https://</span>' +
+    URL_AMI.replace(/^https:\/\//, "").split("/").filter(Boolean).map(function (parte) {
+      return "<wbr><span>" + parte.replace(/[&<>"]/g, "") + "/</span>";
+    }).join("") + "</span>";
   var TITOLO = "Archivio del Maoismo Italiano (AMI)";
   var oggi = new Date();
   var iso = oggi.getFullYear() + "-" + String(oggi.getMonth() + 1).padStart(2, "0") +

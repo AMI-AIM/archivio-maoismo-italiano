@@ -543,6 +543,13 @@
     font: inherit;
     font-weight: 500;
 }
+/* Touch: 44px come gli altri controlli (dopo la regola base, che vince
+   per ordine). */
+@media (pointer: coarse) {
+    .risultati-ordina select {
+        min-height: 44px;
+    }
+}
 
 .risultati-main {
     flex: 1;
@@ -1034,12 +1041,28 @@
     }
 }
 @media (prefers-reduced-motion: reduce) {
+    /* Material toglie ogni transizione con il movimento ridotto
+       (transition: none !important su tutto): qui tornano, con !important, le
+       sole dissolvenze. Spostamenti, scale e sfocature restano fermi. */
     .filtri-flottante[hidden] {
         translate: none;
     }
     @starting-style {
         .filtri-flottante:not([hidden]) {
             translate: none;
+        }
+    }
+    .filtri-flottante {
+        transition:
+            opacity 0.2s var(--ami-ease-out),
+            display 0.2s allow-discrete !important;
+    }
+    .filtri-flottante[hidden] {
+        transition-duration: 0.15s !important;
+    }
+    @media (max-width: 768px) {
+        .ami-js .filtri-sidebar.filtri--aperti .filtri-corpo {
+            transition: opacity 0.2s var(--ami-ease-out) !important;
         }
     }
 }

@@ -17,11 +17,13 @@ import os
 import re
 
 from .dati import leggi_foglio
+from .site_config import permalink
 
 SEGNAPOSTO = '<!-- SCHEDA-RACCOLTA -->'
 SEGNAPOSTO_CIFRE = '<!-- CIFRE-RACCOLTA -->'
 SEGNAPOSTO_INDICE = '<!-- INDICE-PAGINA -->'
 SEGNAPOSTO_PESO_EAD = '<!-- PESO-EAD -->'
+SEGNAPOSTO_URL_CITAZIONE = '<!-- URL-CITAZIONE -->'
 
 
 def _pulito(v):
@@ -141,6 +143,15 @@ def indice_pagina_html(testo):
             + '\n'.join(voci) + '\n</ul>\n</details>')
 
 
+def url_citazione_html(url):
+    """URL da citare, che a video va a capo solo dopo le "/" (stessa forma
+    costruita da navigazione.js quando JavaScript e' attivo)."""
+    resto = url.removeprefix("https://")
+    parti = [p for p in resto.split("/") if p]
+    return ('<span class="citazione-url"><span>https://</span>'
+            + "".join(f"<wbr><span>{html.escape(p)}/</span>" for p in parti) + "</span>")
+
+
 def _peso_file(percorso):
     try:
         byte = os.path.getsize(percorso)
@@ -170,6 +181,7 @@ def inserisci_scheda_raccolta(output_dir, excel_path, df_catalogo):
     if SEGNAPOSTO_PESO_EAD in testo:
         peso = _peso_file(os.path.join(output_dir, 'dati', 'ami-ead.xml'))
         testo = testo.replace(SEGNAPOSTO_PESO_EAD, f', {peso}' if peso else '')
+    testo = testo.replace(SEGNAPOSTO_URL_CITAZIONE, url_citazione_html(permalink()))
     inserita = SEGNAPOSTO in testo
     if inserita:
         testo = testo.replace(SEGNAPOSTO, scheda_raccolta_html(excel_path, df_catalogo))

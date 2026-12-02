@@ -8,7 +8,7 @@ Il modulo NON inserisce più la data di build nelle citazioni.
 import json
 import re
 
-from .site_config import site_url
+from .site_config import permalink as link_permanente
 from .utils import split_nomi
 
 # VERSIONE AGGIORNATA: invalida cache per applicare modifiche HTML/JS
@@ -242,7 +242,7 @@ def costruisci_payload_citazione(
     if titolo in ("", "nan", "None"):
         titolo = "Senza titolo"
     
-    permalink = site_url(f"documenti/{ami_id}/")
+    permalink = link_permanente(f"documenti/{ami_id}/")
     citation_key = sanitize_citation_id(ami_id)
     
     data_display = str(data_formattata or "").strip()

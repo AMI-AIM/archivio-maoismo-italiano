@@ -112,7 +112,6 @@
           img.addEventListener("load", function () { segnaPronta(card); layoutCard(card); }, { once: true });
           img.addEventListener("error", function () { segnaPronta(card); layoutCard(card); }, { once: true });
           img.addEventListener("ami:lazy-loaded", function () {
-            img.style.transition = "";
             segnaPronta(card);
             layoutCard(card);
           }, { once: true });

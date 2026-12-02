@@ -64,4 +64,8 @@ nav:
 extra:
   homepage: /archivio-maoismo-italiano/
   generator: false
+  # Link permanente usato nelle citazioni e nei file EAD3/EAC-CPF. Vuoto =
+  # si usa site_url. Va impostato a "https://w3id.org/maoismo-italiano/" SOLO
+  # quando quel reindirizzamento funziona (documentazione/CONVENZIONI.md, §21).
+  ami_permalink: ""
 

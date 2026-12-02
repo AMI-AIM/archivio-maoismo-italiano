@@ -188,7 +188,8 @@ Per citare la raccolta nel suo insieme:
 <!-- Stesso pannello di "Cita questo documento" nelle schede: i formati
      (Chicago, MLA, BibTeX, Semplice) sono costruiti da
      assets/javascripts/navigazione.js con la data di consultazione di oggi.
-     Senza JavaScript resta visibile la forma semplice qui sotto. -->
+     Senza JavaScript resta visibile la forma semplice qui sotto; il link
+     (permanente, se configurato) lo inserisce scripts/core/raccolta.py. -->
 <div class="citazione-pannello progetto-citazione" role="region" aria-label="Cita l'AMI">
 <div class="citazione-tabs" role="group" aria-label="Formato della citazione" hidden>
 <button class="citazione-tab citazione-tab--active" data-formato="chicago" type="button" aria-pressed="true">Chicago</button>

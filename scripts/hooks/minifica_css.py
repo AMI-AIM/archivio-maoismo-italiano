@@ -13,9 +13,19 @@ La compressione e' volutamente prudente:
 - gli spazi interni si riducono a uno solo, mai a zero, cosi' calc() e
   i valori composti ("0 0 1px", "a - b") restano validi.
 
+Stessa cosa per gli script: i file .js in site/javascripts/ passano per
+rjsmin (dipendenza in requirements.txt), che conosce stringhe, template
+literal ed espressioni regolari. Gli script di Material (site/assets/)
+non vengono toccati. Se rjsmin manca, gli script restano come sono.
+
 Registrato in mkdocs.yml alla voce "hooks".
 """
 import os
+
+try:
+    import rjsmin
+except ImportError:  # il sito si genera lo stesso, solo piu' pesante
+    rjsmin = None
 
 # Caratteri accanto ai quali lo spazio non serve mai
 _SENZA_SPAZIO_PRIMA = set('{};,>')
@@ -89,15 +99,28 @@ def minifica(css):
     return risultato.strip() + '\n'
 
 
-def on_post_build(config):
-    cartella = os.path.join(config['site_dir'], 'stylesheets')
+def minifica_js(js):
+    """Restituisce lo script senza commenti e senza spazi superflui."""
+    return rjsmin.jsmin(js).strip() + '\n'
+
+
+def _comprimi_cartella(cartella, estensione, funzione):
     if not os.path.isdir(cartella):
         return
     for nome in sorted(os.listdir(cartella)):
-        if not nome.endswith('.css'):
+        if not nome.endswith(estensione):
             continue
         percorso = os.path.join(cartella, nome)
         with open(percorso, encoding='utf-8') as f:
             originale = f.read()
         with open(percorso, 'w', encoding='utf-8', newline='\n') as f:
-            f.write(minifica(originale))
+            f.write(funzione(originale))
+
+
+def on_post_build(config):
+    _comprimi_cartella(os.path.join(config['site_dir'], 'stylesheets'), '.css', minifica)
+    if rjsmin is None:
+        print("[minifica] rjsmin non installato: script pubblicati non compressi "
+              "(pip install -r requirements.lock)")
+        return
+    _comprimi_cartella(os.path.join(config['site_dir'], 'javascripts'), '.js', minifica_js)

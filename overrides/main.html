@@ -69,6 +69,8 @@
        script, caricati in fondo alla pagina, arrivano. -->
   <script>document.documentElement.classList.add("ami-js")</script>
   <meta name="ami-base-url" content="{{ base_url }}">
+  {# Link permanente da citare (extra.ami_permalink, w3id.org), o site_url #}
+  <meta name="ami-permalink" content="{{ config.extra.ami_permalink or config.site_url }}">
 
   <!-- Verifica Google Search Console -->
   <meta name="google-site-verification" content="xQJUU2SqHoWn5hhMjxbMHx7rZMFU5ZoCgKhG1u-J8hg" />

@@ -37,7 +37,9 @@ STILE PERSONALIZZATO — TEMA MATERIAL
      skeleton creati da lazy-loading.js (che non applica piu stili inline
      propri; la variante home scura e definita nella sezione
      "CONTESTI SPECIFICI - HOME" in fondo al file). */
-  --ami-skeleton-bg: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  --ami-skeleton-bg: #f0f0f0;
+  /* Fascia chiara che scorre sopra il fondo (::before, solo transform) */
+  --ami-skeleton-luce: linear-gradient(90deg, transparent, #e0e0e0, transparent);
   --ami-skeleton-radius: 4px;
 }
 
@@ -236,6 +238,17 @@ STILE PERSONALIZZATO — TEMA MATERIAL
 .md-header.md-header--shadow:not(.ami-header--scorsa) {
   box-shadow: none;
 }
+/* Header che si nasconde scorrendo (header.autohide di Material): Material
+   lo fa uscire con un ease-in (cubic-bezier(.8,0,.6,1), 250ms), lento
+   proprio all'inizio, quando la fascia copre il testo verso cui si scorre.
+   Qui esce con l'ease-out del sito, in 200ms. Il ritorno resta quello di
+   Material (gia' un ease-out). Con il movimento ridotto Material toglie
+   comunque ogni transizione: l'header scatta. */
+.md-header[hidden] {
+  transition:
+    transform 200ms var(--ami-ease-out),
+    box-shadow 200ms var(--ami-ease-out);
+}
 .md-header__title {
   display: none !important;
 }
@@ -312,6 +325,30 @@ STILE PERSONALIZZATO — TEMA MATERIAL
 .no-js .md-header__nav-item--dropdown:hover .md-header__dropdown-menu,
 .no-js .md-header__nav-item--dropdown:focus-within .md-header__dropdown-menu {
   display: block;
+}
+
+/* Apertura col puntatore: il menu scende di 4px dalla fascia e appare in
+   150ms. Aperto da tastiera (.is-da-tastiera, navigazione.js) compare
+   subito; la chiusura e' sempre immediata. Con il movimento ridotto resta
+   la sola dissolvenza (!important: Material toglie ogni transizione). */
+.md-header__nav-item--dropdown.is-open:not(.is-da-tastiera) .md-header__dropdown-menu {
+  transition: opacity 150ms var(--ami-ease-out), translate 150ms var(--ami-ease-out);
+}
+@starting-style {
+  .md-header__nav-item--dropdown.is-open:not(.is-da-tastiera) .md-header__dropdown-menu {
+    opacity: 0;
+    translate: 0 -4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-header__nav-item--dropdown.is-open:not(.is-da-tastiera) .md-header__dropdown-menu {
+    transition: opacity 150ms var(--ami-ease-out) !important;
+  }
+  @starting-style {
+    .md-header__nav-item--dropdown.is-open:not(.is-da-tastiera) .md-header__dropdown-menu {
+      translate: none;
+    }
+  }
 }
 
 .md-header__nav-item--dropdown.is-open .md-header__dropdown-caret,
@@ -684,9 +721,15 @@ html.ami-drawer-aperto body {
 /* Movimento ridotto: il menu compare senza scivolare; il velo scuro
    resta una dissolvenza (aiuta a capire cosa succede, non si muove). */
 @media (prefers-reduced-motion: reduce) {
+  /* Material toglie ogni transizione con il movimento ridotto
+     (transition: none !important su tutto): qui tornano, con !important, le
+     sole dissolvenze. Spostamenti, scale e sfocature restano fermi. */
   .md-drawer,
   #__drawer:checked ~ .md-drawer {
     transition: none;
+  }
+  .md-drawer-overlay {
+    transition: opacity 0.2s var(--ami-ease-out) !important;
   }
 }
 
@@ -1495,12 +1538,15 @@ textarea {
    SKELETON LOADING ANIMATIONS
    ========================================================================== */
 
+/* Lo scintillio sposta una fascia (::before) con transform, non il
+   background-position del segnaposto: quello ridipingeva ogni fotogramma,
+   all'infinito, proprio mentre la pagina carica le immagini. */
 @keyframes skeleton-loading {
-    0% {
-        background-position: 200% 0;
+    from {
+        transform: translateX(-100%);
     }
-    100% {
-        background-position: -200% 0;
+    to {
+        transform: translateX(100%);
     }
 }
 
@@ -1512,11 +1558,16 @@ textarea {
     position: relative;
     overflow: hidden;
     background: var(--ami-skeleton-bg);
-    background-size: 200% 100%;
-    animation: skeleton-loading 1.5s linear infinite;
     border-radius: var(--ami-skeleton-radius);
     display: inline-block;
     vertical-align: middle;
+}
+.lazy-skeleton::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--ami-skeleton-luce);
+    animation: skeleton-loading 1.5s linear infinite;
 }
 
 /* ==========================================================================
@@ -1567,7 +1618,6 @@ html:not(.ami-js) .lazy-img[data-src] {
 
 .lazy-skeleton.error-state {
     background: var(--ami-errore-tenue) !important;
-    animation: none !important;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1579,6 +1629,10 @@ html:not(.ami-js) .lazy-img[data-src] {
    .lazy-skeleton.error-state qui sopra ha !important e vince sempre, sia
    sullo skeleton chiaro di default sia sul grigio scuro della home
    (body:has(.banner-content-home), che non usa !important). */
+
+.lazy-skeleton.error-state::before {
+    content: none;
+}
 
 .lazy-skeleton.error-state::after {
     content: 'Immagine non disponibile';
@@ -1609,8 +1663,13 @@ html:not(.ami-js) .lazy-img[data-src] {
 /* Riduci animazioni per utenti con preferenze di movimento ridotto */
 @media (prefers-reduced-motion: reduce) {
     .lazy-skeleton {
-        animation: none;
         background: var(--ami-skeleton-fermo);
+    }
+    .lazy-skeleton::before {
+        content: none;
+    }
+    .ami-js .lazy-img {
+        transition: opacity 200ms var(--ami-ease-out) !important;
     }
 }
 
@@ -1708,7 +1767,7 @@ RESET ESTESO: elimina qualunque bordo/ombra residuo del tema
     object-fit: contain;
     display: block;
     opacity: 0.9;
-    transition: opacity 0.15s ease;
+    transition: opacity 0.15s var(--ami-ease-out);
 }
 .ami-footer__social-link:hover .ami-footer__ia-logo {
     opacity: 1;
@@ -3186,9 +3245,14 @@ input[type="search"]::-webkit-search-cancel-button {
   .md-typeset .ami-404__secondario {
     padding-block: 0.3rem;
   }
+  /* "Scheda completa ›" sta da solo sotto la segnatura della raccolta,
+     senza link vicini: l'area puo' arrivare a 44px (prima 28px). */
+  .md-typeset .progetto-cifre__link {
+    padding-block: 0.7rem;
+  }
 }
 
-/* --- Footer: ritocco (ottobre 2026) --------------------------------------
+/* --- Footer: ritocco (ottobre 2026)--------------------------------------
    Riga finale con il numero di documenti e la data di pubblicazione,
    scritti dall'hook scripts/hooks/colophon.py. */
 .ami-footer__bottom {

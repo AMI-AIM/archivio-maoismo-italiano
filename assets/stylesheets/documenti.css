@@ -459,6 +459,9 @@ dichiarato come ".md-typeset h1.doc-title-large" (0,2,1).
   from { opacity: 0; filter: blur(2px); }
 }
 @media (prefers-reduced-motion: reduce) {
+  /* Material toglie ogni transizione con il movimento ridotto
+     (transition: none !important su tutto): qui tornano, con !important, le
+     sole dissolvenze. Spostamenti, scale e sfocature restano fermi. */
   .citazione-copia > .ami-icona,
   .citazione-copia:has(> .ami-icona)::before {
     scale: 1;
@@ -466,6 +469,13 @@ dichiarato come ".md-typeset h1.doc-title-large" (0,2,1).
   }
   .citazione-copia__etichetta.is-entrata {
     animation-name: ami-etichetta-entra-ridotta;
+  }
+  .citazione-copia > .ami-icona,
+  .citazione-copia:has(> .ami-icona)::before {
+    transition: opacity .15s cubic-bezier(0.2, 0, 0, 1) !important;
+  }
+  .citazione-pannello[id^="citazione-pannello-"] {
+    transition: opacity .2s var(--ami-ease-out) !important;
   }
 }
 @keyframes ami-etichetta-entra-ridotta {
@@ -742,6 +752,19 @@ necessario. La data resta a 21px: titolo (29px+) e data si distinguono.
   line-height: var(--ami-line-height-snug);
   overflow-wrap: anywhere;
 }
+/* Touch: i valori-link della Scheda (autore, organizzazioni, percorsi,
+   EAC-CPF) erano alti 17px. Restano in linea, cosi' le virgole seguono
+   il nome anche quando va a capo: righe da 46px e 14px di padding sopra
+   e sotto danno a ogni riga di link un'area di ~45px, senza sovrapporsi
+   a quella della riga accanto. */
+@media (pointer: coarse) {
+  .md-typeset .doc-scheda__campo dd:has(a) {
+    line-height: 2.3rem;
+  }
+  .md-typeset .doc-scheda__campo dd a {
+    padding-block: 0.7rem;
+  }
+}
 
 /* Nell'archivio: documenti vicini per organizzazione e per anno */
 .doc-correlati {
@@ -929,6 +952,10 @@ necessario. La data resta a 21px: titolo (29px+) e data si distinguono.
 @media (prefers-reduced-motion: reduce) {
   .embed-visore--attesa::after {
     animation: none;
+  }
+  .embed-visore--attesa::before,
+  .embed-visore--attesa::after {
+    transition: opacity 200ms var(--ami-ease-out), visibility 0s linear 200ms !important;
   }
 }
 

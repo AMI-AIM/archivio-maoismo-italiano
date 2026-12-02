@@ -23,7 +23,7 @@ import re
 import xml.etree.ElementTree as ET
 
 from .dati import leggi_foglio
-from .site_config import data_pubblicazione, site_url
+from .site_config import data_pubblicazione, permalink
 from .utils import formatta_estremo, soggetto_produttore, split_nomi
 
 NS_EAD = 'http://ead3.archivists.org/schema/'
@@ -141,7 +141,7 @@ def _nome_ead(parent, nome, indice, tag_ignoto='corpname', relator=None):
 # ---------------------------------------------------------------------------
 def _control_ead(ead, raccolta, oggi):
     control = _sub(ead, NS_EAD, 'control')
-    _sub(control, NS_EAD, 'recordid', 'AMI', instanceurl=site_url('dati/ami-ead.xml'))
+    _sub(control, NS_EAD, 'recordid', 'AMI', instanceurl=permalink('dati/ami-ead.xml'))
     filedesc = _sub(control, NS_EAD, 'filedesc')
     titlestmt = _sub(filedesc, NS_EAD, 'titlestmt')
     _sub(titlestmt, NS_EAD, 'titleproper', raccolta.get('3.1.2') or AGENZIA)
@@ -254,7 +254,7 @@ def _componente(dsc, r, indice):
         _paragrafi(_sub(c, NS_EAD, 'acqinfo'), NS_EAD, _v(r.get('provenienza')))
 
     p = _sub(_sub(c, NS_EAD, 'otherfindaid'), NS_EAD, 'p')
-    _sub(p, NS_EAD, 'ref', f'Scheda {ami_id} nel catalogo AMI', href=site_url(f'documenti/{ami_id}/'))
+    _sub(p, NS_EAD, 'ref', f'Scheda {ami_id} nel catalogo AMI', href=permalink(f'documenti/{ami_id}/'))
 
     ca = ET.Element(f'{{{NS_EAD}}}controlaccess')
     for nome in split_nomi(_v(r.get('organizzazione'))) + split_nomi(_v(r.get('organizzazioni_collegate'))):
@@ -366,7 +366,7 @@ def _relations_eac(nome, relazioni, indice, nome_da_id):
         relation = _sub(rel_el, NS_EAC, 'relation')
         te = _sub(relation, NS_EAC, 'targetEntity',
                   targetType='person' if tipo == 'persona' else 'corporateBody',
-                  valueURI=site_url(f"dati/eac/{info['id']}.xml") if info.get('id') else None)
+                  valueURI=permalink(f"dati/eac/{info['id']}.xml") if info.get('id') else None)
         _sub(te, NS_EAC, 'part', altro)
         # Date della relazione: "1966-1968", "1968-????" -> dateRange;
         # altre forme ("attestato al 1969-10-03") restano nella nota.
