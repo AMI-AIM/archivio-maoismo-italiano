@@ -146,6 +146,9 @@
     "alternateName": "AMI - Archivio Maoismo Italiano",
     "url": "{{ config.site_url }}",
     "inLanguage": "it",
+    {%- if config.extra.ami_wikidata %}
+    "sameAs": "https://www.wikidata.org/wiki/{{ config.extra.ami_wikidata }}",
+    {%- endif %}
     "potentialAction": {
       "@type": "SearchAction",
       "target": {

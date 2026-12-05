@@ -32,10 +32,22 @@ def leggi_permalink(testo):
     return valore
 
 
+def leggi_wikidata(testo):
+    """Q-codice di extra.ami_wikidata in un mkdocs.yml, o ''."""
+    match = re.search(r"^[ \t]+ami_wikidata:[ \t]*[\"']?([^\"'\s#]*)", testo, re.MULTILINE)
+    valore = match.group(1) if match else ""
+    if valore and not re.fullmatch(r"Q[1-9][0-9]*", valore):
+        raise RuntimeError(f"ami_wikidata in mkdocs.yml deve essere un Q-codice ({valore})")
+    return valore
+
+
 SITE_URL = _read_site_url()
 SITE_PATH = urlparse(SITE_URL).path.rstrip("/")
 # Base dei link permanenti (citazioni, EAD3/EAC-CPF): w3id.org se configurato.
 PERMALINK_URL = leggi_permalink(_MKDOCS_CONFIG.read_text(encoding="utf-8")) or SITE_URL
+# Elemento Wikidata dell'archivio, come URL (sameAs nel JSON-LD), o ''.
+_WIKIDATA_ID = leggi_wikidata(_MKDOCS_CONFIG.read_text(encoding="utf-8"))
+WIKIDATA_ARCHIVIO = f"https://www.wikidata.org/wiki/{_WIKIDATA_ID}" if _WIKIDATA_ID else ""
 
 
 def site_path(path=""):

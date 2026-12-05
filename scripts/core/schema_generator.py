@@ -4,7 +4,7 @@ Aiuta Google a comprendere la struttura dei dati.
 """
 
 from core.iiif import FORMATO_IIIF
-from core.site_config import SITE_URL, url_assoluto
+from core.site_config import SITE_URL, WIKIDATA_ARCHIVIO, url_assoluto
 
 
 class SchemaGenerator:
@@ -148,6 +148,8 @@ class SchemaGenerator:
             },
             "inLanguage": (lingue[0] if lingue and len(lingue) == 1 else (lingue or "it")),
         }
+        if WIKIDATA_ARCHIVIO:
+            schema["isPartOf"]["sameAs"] = WIKIDATA_ARCHIVIO
 
         if descrizione and descrizione.strip():
             schema["description"] = descrizione[:300]

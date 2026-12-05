@@ -81,7 +81,7 @@ def _link_iiif(manifesto):
 # Versione dell'impaginazione della scheda: entra nell'hash della cache,
 # cosi' un cambio di template rigenera tutte le schede anche se i dati
 # della riga non sono cambiati.
-SCHEDA_TEMPLATE_VERSION = "2026-12-iiif-1"
+SCHEDA_TEMPLATE_VERSION = "2026-12-wikidata-1"
 
 _MAX_CORRELATI = 4
 
