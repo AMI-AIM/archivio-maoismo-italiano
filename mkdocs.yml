@@ -67,5 +67,5 @@ extra:
   # Link permanente usato nelle citazioni e nei file EAD3/EAC-CPF. Vuoto =
   # si usa site_url. Va impostato a "https://w3id.org/maoismo-italiano/" SOLO
   # quando quel reindirizzamento funziona (documentazione/CONVENZIONI.md, §21).
-  ami_permalink: ""
+  ami_permalink: "https://w3id.org/maoismo-italiano/"
 

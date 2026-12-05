@@ -49,7 +49,7 @@
     </description>
     <relations>
       <relation>
-        <targetEntity targetType="person" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-P-001.xml">
+        <targetEntity targetType="person" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-P-001.xml">
           <part>Mao Zedong</part>
         </targetEntity>
         <dateRange>

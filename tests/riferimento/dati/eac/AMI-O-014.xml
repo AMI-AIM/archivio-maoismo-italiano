@@ -50,7 +50,7 @@
     </description>
     <relations>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-010.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-010.xml">
           <part>Comitato di Partito di Catania (UCI m-l)</part>
         </targetEntity>
         <relationType>gerarchica</relationType>
