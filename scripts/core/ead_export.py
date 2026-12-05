@@ -23,6 +23,7 @@ import re
 import xml.etree.ElementTree as ET
 
 from .dati import leggi_foglio
+from .iiif import manifesto_iiif
 from .site_config import data_pubblicazione, permalink
 from .utils import formatta_estremo, soggetto_produttore, split_nomi
 
@@ -242,6 +243,11 @@ def _componente(dsc, r, indice):
     if m:
         _sub(did, NS_EAD, 'dao', daotype='derived', href=f'https://archive.org/details/{m.group(1)}',
              linktitle='Riproduzione digitale su Internet Archive')
+        manifesto = manifesto_iiif(m.group(1), _v(r.get('tipo')))
+        if manifesto:
+            # Stesse pagine come manifesto IIIF (Presentation API 3.0)
+            _sub(did, NS_EAD, 'dao', daotype='derived', localtype='iiif-manifest',
+                 href=manifesto, linktitle='Manifesto IIIF (Presentation API 3.0)')
 
     if _v(r.get('descrizione')):
         _paragrafi(_sub(c, NS_EAD, 'scopecontent'), NS_EAD, _v(r.get('descrizione')))

@@ -381,3 +381,21 @@ github.com/perma-id/w3id.org è stata accettata e il reindirizzamento funziona:
 Se il sito cambia indirizzo (dominio proprio, altro hosting), non si tocca
 `ami_permalink`: si aggiorna la destinazione nel file `.htaccess` di w3id, con
 una nuova pull request, e le citazioni già pubblicate continuano a funzionare.
+
+## 22. Manifesti IIIF (dic. 2026)
+Internet Archive pubblica per ogni item un manifesto IIIF (Presentation API
+3.0): l'elenco ordinato delle pagine, che Mirador, Universal Viewer o Tropy
+aprono per confrontare, annotare e citare le pagine. AMI non produce nulla, ne
+riporta solo l'indirizzo (`core/iiif.py`):
+- nella scheda, azione «Manifesto IIIF» sotto il visore. Il link segue la
+  convenzione IIIF del drag-and-drop (`?manifest=`): si trascina dentro un
+  visualizzatore; con un clic apre il manifesto;
+- in EAD3, un secondo `<dao>` con `localtype="iiif-manifest"`, accanto a quello
+  della pagina di Internet Archive;
+- nel JSON-LD, `associatedMedia` con `encodingFormat` del profilo IIIF 3.0.
+
+Solo per i documenti a immagini (anche l'audio): per Testo, Testo_bilingue e
+Trascrizione Internet Archive non ha immagini e risponde con un errore
+(`TIPI_SENZA_IMMAGINI`). Verificato a dic. 2026 su tutti i 110 item del
+Catalogo. I dati di prova del golden test non hanno link a Internet Archive:
+il link nella scheda lo controlla `tests/test_iiif.py`.

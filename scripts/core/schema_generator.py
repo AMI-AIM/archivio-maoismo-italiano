@@ -3,6 +3,7 @@ Generazione schema.org JSON-LD per migliorare ricercabilità.
 Aiuta Google a comprendere la struttura dei dati.
 """
 
+from core.iiif import FORMATO_IIIF
 from core.site_config import SITE_URL, url_assoluto
 
 
@@ -90,7 +91,7 @@ class SchemaGenerator:
     
     @staticmethod
     def document_schema(ami_id, titolo, descrizione, tipo, autori, organizzazioni,
-                         data_pubblicazione, keywords, url_ia=None, immagine_url=None,
+                         data_pubblicazione, keywords, url_ia=None, manifesto_iiif=None, immagine_url=None,
                          lingue=None, editori=None, enti=None):
         """
         Schema per un documento d'archivio.
@@ -112,6 +113,8 @@ class SchemaGenerator:
                 se non determinabile
             keywords: lista di argomenti/serie collegati al documento
             url_ia: URL della fonte primaria su Internet Archive, se presente
+            manifesto_iiif: URL del manifesto IIIF delle pagine (core/iiif.py),
+                se il documento ne ha uno
             immagine_url: URL di un'immagine rappresentativa, se presente
             lingue: codici BCP 47 delle lingue del documento (es. ['zh', 'it']);
                 default ['it']
@@ -169,6 +172,16 @@ class SchemaGenerator:
 
         if url_ia and url_ia != '#':
             schema["sameAs"] = url_ia
+
+        if manifesto_iiif:
+            # Riproduzione digitale in IIIF: il media type con il profilo
+            # IIIF 3.0 la rende riconoscibile agli harvester.
+            schema["associatedMedia"] = {
+                "@type": "MediaObject",
+                "name": "Manifesto IIIF",
+                "contentUrl": manifesto_iiif,
+                "encodingFormat": FORMATO_IIIF,
+            }
 
         if immagine_url:
             schema["image"] = url_assoluto(immagine_url)

@@ -14,6 +14,7 @@ from .citazioni import (
     yaml_value,
 )
 from .schema_generator import SchemaGenerator
+from .iiif import link_trascinabile, manifesto_iiif
 from .site_config import site_path
 from .soggetti import crea_link, link_lista
 from .utils import (
@@ -41,6 +42,8 @@ _ICONE = {
     "cita": "M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z",
     "schermo": "M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z",
     "esterno": "M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z",
+    # Pagine sovrapposte: manifesto IIIF (elenco ordinato delle pagine)
+    "iiif": "M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z",
     "copia": "M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z",
 }
 
@@ -63,10 +66,22 @@ def _link_ia(url_attr, etichetta="Apri su Internet Archive"):
     )
 
 
+def _link_iiif(manifesto):
+    """Azione "manifesto IIIF" della barra sotto il visore (core/iiif.py).
+    Il link si puo' trascinare in un visualizzatore IIIF (Mirador,
+    Universal Viewer); con un clic apre il manifesto."""
+    href = html.escape(link_trascinabile(manifesto), quote=True)
+    return (
+        f'<a class="embed-azione embed-azione--iiif" href="{href}" target="_blank" rel="noopener" '
+        'title="Manifesto IIIF: trascinalo in un visualizzatore IIIF, come Mirador o Universal Viewer">'
+        f'{_icona("iiif")}<span>Manifesto IIIF</span>{_NUOVA_SCHEDA}</a>'
+    )
+
+
 # Versione dell'impaginazione della scheda: entra nell'hash della cache,
 # cosi' un cambio di template rigenera tutte le schede anche se i dati
 # della riga non sono cambiati.
-SCHEDA_TEMPLATE_VERSION = "2026-10-isad-6"
+SCHEDA_TEMPLATE_VERSION = "2026-12-iiif-1"
 
 _MAX_CORRELATI = 4
 
@@ -282,6 +297,9 @@ def crea_schede(df, persone, organizzazioni, output_dir, cache_manager=None):
             match = re.search(r"/details/([^/?#]+)", url_ia)
             if match:
                 identifier = match.group(1)
+        # Manifesto IIIF di Internet Archive (solo documenti a immagini)
+        manifesto = manifesto_iiif(identifier, tipo)
+        link_iiif_html = ("\n" + _link_iiif(manifesto)) if manifesto else ""
         
         # =====================================================================
         # DESCRIZIONE IA
@@ -428,6 +446,7 @@ def crea_schede(df, persone, organizzazioni, output_dir, cache_manager=None):
             data_pubblicazione=anno_pubblicazione,
             keywords=serie_tags,
             url_ia=url_ia,
+            manifesto_iiif=manifesto,
             immagine_url=immagine_url_schema,
             lingue=[_CODICI_LINGUA[l.strip().lower()] for l in lingua_raw.split(";")
                     if l.strip().lower() in _CODICI_LINGUA] or None,
@@ -533,7 +552,7 @@ hide:
 </div>
 <div class="embed-footer">
 {citazione_bottone_html}
-{_link_ia(url_ia_attr)}
+{_link_ia(url_ia_attr)}{link_iiif_html}
 </div>
 </div>
 """
@@ -575,7 +594,7 @@ hide:
 </div>
 <div class="embed-footer">
 {citazione_bottone_html}
-{_link_ia(url_ia_attr)}
+{_link_ia(url_ia_attr)}{link_iiif_html}
 </div>
 """
         
@@ -597,7 +616,7 @@ hide:
             content += f"""
 <div class="embed-footer">
 {citazione_bottone_html}
-{_link_ia(url_ia_attr)}
+{_link_ia(url_ia_attr)}{link_iiif_html}
 </div>
 """
         
@@ -621,7 +640,7 @@ hide:
 <div class="embed-footer">
 {citazione_bottone_html}
 <button class="fullscreen-btn embed-azione" data-target="{fs_id}" type="button">{_icona("schermo")}<span>Schermo intero</span></button>
-{_link_ia(url_ia_attr)}
+{_link_ia(url_ia_attr)}{link_iiif_html}
 </div>
 """
         
