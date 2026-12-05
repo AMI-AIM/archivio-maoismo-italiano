@@ -90,6 +90,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1967-citazioni-dalle-opere-del-presidente-mao-tse-tung-lingue-estere" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1967-citazioni-dalle-opere-del-presidente-mao-tse-tung-lingue-estere/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Seconda edizione in italiano (1968) del famosissimo "Libretto rosso" (Quotations from Chairman Mao Tse-tung o ​毛主席语录), antologia contenente le iconiche citazioni del presidente cinese Mao Zedong, stampata a Pechino dalla Casa editrice in lingue estere. Libro tradotto da un team di italiani residenti a Pechino, tra cui Manlio Dinucci e Primerose Gigliesi, e pubblicato dalla Casa editrice in lingue estere, Pechino, pp. 328, 1968. Copertina in vinile rosso, 14x10 cm.</p>
@@ -140,6 +141,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/sulla-giusta-soluzione-delle-contraddizioni-in-seno-al-popolo" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/sulla-giusta-soluzione-delle-contraddizioni-in-seno-al-popolo/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Famoso discorso del Presidente cinese Mao Zedong. Traduzione ufficiale curata dalla Casa editrice in lingue estere di Pechino, 1967.</p>
@@ -187,6 +189,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/idee-errate" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/idee-errate/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo tradotto e pubblicato dalla Casa editrice in lingue estere di Pechino. Testo originale "ON CORRECTING MISTAKEN IDEAS IN THE PARTY (December 1929)"</p>
@@ -234,6 +237,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/dichiarazione-in-supporto-degli-afroamericani" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/dichiarazione-in-supporto-degli-afroamericani/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Discorso del Presidente cinese Mao Zedong in supporto alla lotta degli afroamericani, pronunciato in occasione dell'omicidio del Dottor Martin Luther King Jr.</p>
@@ -282,6 +286,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/idee-giuste" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/idee-giuste/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Articolo del presidente cinese Mao Zedong, parte della "Risoluzione del Comitato centrale del Partito comunista cinese su alcuni problemi dell'attuale lavoro nelle campagne''</p>
@@ -331,6 +336,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/tre-vecchi-articoli" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/tre-vecchi-articoli/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Collezione dei "tre vecchi articoli" (anche detti tre articoli letti costantemente), tradotta e pubblicata dalla Casa editrice in lingue estere di Pechino, 1968.</p>
@@ -378,6 +384,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/preoccuparsi-delle-condizioni-di-vita-delle-masse-fare-attenzione-ai-metodi-di-lavoro" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/preoccuparsi-delle-condizioni-di-vita-delle-masse-fare-attenzione-ai-metodi-di-lavoro/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo contenente le conclusioni del presidente cinese Mao Zedong al II Congresso nazionale dei rappresentanti operai e contadini. Tradotto e pubblicato dalla Casa editrice in lingue estere di Pechino, 1968.</p>
@@ -422,6 +429,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/comitati-di-partito" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/comitati-di-partito/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo contenente due testi del Presidente Mao Zedong, "Sul Rafforzamento Del Sistema Dei Comitati Di Partito" e "Metodi Di Lavoro Dei Comitati Di Partito". Traduzione ufficiale a cura della Casa editrice in lingue estere di Pechino</p>
@@ -466,6 +474,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/movimento-giovanile" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/movimento-giovanile/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Discorso del Presidente cinese Mao Zedong. Traduzione e pubblicazione a cura della Casa editrice in lingue estere di Pechino, 1969.</p>
@@ -510,6 +519,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/popoli-di-tutto-il-mondo" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/popoli-di-tutto-il-mondo/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo contenente la dichiarazione anti-imperialista del presidente cinese Mao Zedong, tradotto e pubblicato dalla Casa editrice in lingue estere di Pechino, 1970.</p>
@@ -560,6 +570,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/circolare-16-maggio" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/circolare-16-maggio/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo contente la "Circolare del Comitato Centrale del Partito Comunista</p>
@@ -608,6 +619,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/la-classe-operai-deve-esercitare-la-sua-direzione-in-ogni-cam" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/la-classe-operai-deve-esercitare-la-sua-direzione-in-ogni-cam/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Articolo ad opera di Yao Wenyuan e pubblicato originariamente su Hongqi. Traduzione ufficiale a cura della Casa editrice in lingue estere di Pechino, 1968.</p>
@@ -656,6 +668,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/statuto-pcdiml" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/statuto-pcdiml/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo contenente Dichiarazione di principio e Statuto del Partito Comunista d'Italia (marxista-leninista), fondato nell'ottobre del 1966 a Livorno.</p>
@@ -721,6 +734,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/delegazione-pcd-i-pcc" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/delegazione-pcd-i-pcc/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Delegazione del Partito Comunista d'Italia (marxista-leninista) ricevuta a Pechino dalla leadership del Partito Comunista Cinese. In rappresentanza del PCd'I (ml), in ordine, Osvaldo Pesce e Dino Dini. La leadership cinese è composta da, sempre in ordine, Chen Boda, Kang Sheng, Jiang Qing, Mao Zedong, Zhou Enlai, Yao Wenyuan.</p>
@@ -797,6 +811,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/Pesce-e-Mao" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/Pesce-e-Mao/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Osvaldo Pesce, rappresentante del Partito Comunista d'Italia (marxista-leninista), incontra il presidente del Partito Comunista Cinese Mao Zedong. Foto pubblicata su Nuova Unità (31 agosto 1968, p. 4.)</p>
@@ -848,6 +863,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/renmin-ribao-3-ottobre-1969-p.-1-fosco-dinucci-ai-festeggiamenti-rpc" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/renmin-ribao-3-ottobre-1969-p.-1-fosco-dinucci-ai-festeggiamenti-rpc/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Fosco Dinucci, segretario del Partito comunista d'Italia (marxista-leninista), ricevuto dalla leadership cinese in occasione dei festeggiamenti del 1° ottobre 1969. Nella foto compaiono, in ordine, Zhou Enlai, Mao Zedong, Lin Biao, Kang Sheng e Chen Boda. Foto pubblicata su Renmin Ribao (Quotidiano del Popolo, 3 ottobre 1969, p. 1).</p>
@@ -910,6 +926,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/studenti-ed-intellettuali-ciclostilato-uci-m-l" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/studenti-ed-intellettuali-ciclostilato-uci-m-l/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Volantino ciclostilato a cura dell'Unione dei Comunisti Italiani (marxisti-leninisti), meglio conosciuta come Servire il Popolo. Il volantino riporta un appello a "Studenti ed Intellettuali Rivoluzionari" affinché questi si uniscano all'organizzazione maoista.</p>
@@ -952,6 +969,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/delegazione-edizioni-oriente" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/delegazione-edizioni-oriente/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>"Il compagno Mao Tse-tung riceve la delegazione delle Edizioni Oriente, guidata dal compagno Dino Frangioni (Livio), Pechino, 17 maggio 1964." Da Nuova Unità, no. 4, giugno 1964.</p>
@@ -1006,6 +1024,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/mao-tse-tung-citazioni-presidente-vinile" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/mao-tse-tung-citazioni-presidente-vinile/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Vinile 33rpm delle dimensioni di un vinile 45rpm con discorsi di Mao Tse-Tung tradotti in italiano con musica popolare cinese in background.</p>
@@ -1047,6 +1066,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/ribellarsi-e-giusto" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/ribellarsi-e-giusto/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Mao Tse Tung Ribellarsi è giusto</p>
@@ -1092,6 +1112,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-01" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-01/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 1 - ottobre 1967</p>
@@ -1136,6 +1157,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-02" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-02/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 2 - novembre 1967</p>
@@ -1180,6 +1202,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-03" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-03/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 3 - gennaio 1968</p>
@@ -1224,6 +1247,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-04" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-04/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 4 - febbraio 1968</p>
@@ -1268,6 +1292,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-05-06" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-05-06/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 5 - 6, marzo - aprile 1968</p>
@@ -1312,6 +1337,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-07" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-07/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 7 - maggio 1968</p>
@@ -1356,6 +1382,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-08-09" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-08-09/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 8 - 9, giugno - luglio 1968</p>
@@ -1400,6 +1427,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-10" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-10/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 10 - settembre 1968</p>
@@ -1447,6 +1475,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lavoro-politico-11-12" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lavoro-politico-11-12/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>rivista "Lavoro politico", n. 11 - 12, dicembre 1968 - gennaio 1969</p>
@@ -1504,6 +1533,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/bussola-popoli-rivoluzionari" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/bussola-popoli-rivoluzionari/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo contenente un editoriale del Renmin Ribao (Quotidiano del Popolo) del 18 settembre 1968 e uno del Jiefangjun Bao dello stesso giorno.</p>
@@ -1549,6 +1579,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/sulla-tattica-contro-limperialismo-giapponese" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/sulla-tattica-contro-limperialismo-giapponese/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Rapporto del presidente cinese Mao Zedong alla Conferenza degli attivisti del Partito tenutasi il 27 dicembre 1935 a Wayaopao.</p>
@@ -1750,6 +1781,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/viva-il-popolo-cinese" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/viva-il-popolo-cinese/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Magazine a cura dell'Unione dei Comunisti Italiani (marxisti-leninisti), pubblicata attraverso la casa editrice di partito, Edizioni Servire il Popolo.</p>
@@ -1796,6 +1828,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/in-caso-di-golpe-AMI" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/in-caso-di-golpe-AMI/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Antologia pubblicata dalla casa editrice di Nuova Sinistra Savelli, a cura di Vincenzo Calò, fondatore di Stella Rossa - Fronte Rivoluzionario Marxista-Leninista.</p>
@@ -1852,6 +1885,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/compiti-guerra-giapponese" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/compiti-guerra-giapponese/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>"Questo rapporto fu presentato dal compagno Mao Tse-tung alla conferenza nazionale del Partito comunista cinese tenutasi a Yenan il 3 maggio 1937."</p>
@@ -1899,6 +1933,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/comunicato-ix-cc" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/comunicato-ix-cc/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Sommario della seconda sessione plenaria del CC del PCC, tenutasi in seguito al IX Congresso (1969).</p>
@@ -1952,6 +1987,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/sulla-guerra-popolare" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/sulla-guerra-popolare/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Raccolta antologica di citazioni a tema militare (in particolare sulla "Guerra popolare di lunga durata" maoista) del Presidente cinese Mao Zedong. Segue lo stile delle più famose Citazioni dalle opere del Presidente Mao Tse-tung, meglio conosciuto come Libretto rosso, e ne fornisce una sorta di appendice tematica.</p>
@@ -2007,6 +2043,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/membri-del-partito-avanzati" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/membri-del-partito-avanzati/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>L'opuscolo contiene un editoriale condiviso tra Renmin Ribao (Quotidiano del Popolo), Hongqi (Bandiera Rossa) e Jiefangjun Bao (Quotidiano dell'EPL), pubblicato il 1 luglio 1970, in commemorazione del 49° anniversario della fondazione del Partito Comunista Cinese</p>
@@ -2053,6 +2090,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/citazioni-del-presidente-mao-tse-tung-feltrinelli" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/citazioni-del-presidente-mao-tse-tung-feltrinelli/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Edizione italiana del famoso Libretto rosso [originale 毛主席语录 (Máo Zhǔxí Yǔlù)] a cura della casa editrice milanese Feltrinelli. L'edizione si distingue per la mancanza della prefazione del Maresciallo Lin Biao e per l'anonimità del processo di traduzione.</p>
@@ -2096,6 +2134,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/breviario-delle-guardie-rosse" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/breviario-delle-guardie-rosse/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Edizione italiana del famoso Libretto rosso [originale 毛主席语录 (Máo Zhǔxí Yǔlù)] a cura della casa editrice milanese Longanesi &amp; C. L'edizione si distingue per il colore bianco della copertina e per l'utilizzo della prefazione firmata dal "Dipartimento Politico dell'Esercito Popolare di Liberazione" (1 agosto 1965) antecedente a quella del Maresciallo Lin Biao (16 dicembre 1966)</p>
@@ -2146,6 +2185,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/sulla-nuova-democrazia" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/sulla-nuova-democrazia/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Questo saggio, scritto da Mao Zedong nel 1940, è trai testi fondativi del maoismo e del sistema di governance della Repubblica Popolare Cinese. Esso immagina la società di "Nuova Democrazia", applicazione cinese di una transizione graduale al socialismo. Questo periodo si caratterizza per la collaborazione del Partito Comunista Cinese con le "classi patriottiche", cioè tutte le persone anti-imperialiste e anti-feudali.</p>
@@ -2195,6 +2235,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/analisi-delle-classi" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/analisi-delle-classi/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>In questo articolo del 1926 Mao Zedong, allora Segretario della Commissione del Movimento Contadino, polemizza con due ali distinte del Partito, l'una esclusivamente concentrata sull'alleanza con il Guomindang (KMT), l'altra sul lavoro tra il numericamente esiguo proletariato industriale cinese. Mao divide la popolazione cinese in nemici e alleati della rivoluzione, individuando nel proletariato la forza guida, nei contadini il principale alleato e nella borghesia terriera il nemico.</p>
@@ -2248,6 +2289,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/sulla-pratica" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/sulla-pratica/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Saggio fondamentale del maoismo, scritto dal Presidente Mao Zedong nel 1937 "per denunciare, basandosi sulla teoria marxista della conoscenza, gli errori di carattere soggettivo del dogmatismo e dell'empirismo [...] in seno al nostro Partito".</p>
@@ -2297,6 +2339,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-monti-chingkang" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-monti-chingkang/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>L'opuscolo contiene il rapporto, scritto da Mao Zedong il 25 novembre 1928, riguardante l'esperienza della prima base rivoluzionaria dell'Esercito rosso cinese.</p>
@@ -2343,6 +2386,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/questione-dellindipendenza" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/questione-dellindipendenza/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Saggio presentato durante la sesta sessione plenaria del VI Comitato Centrale del Partito Comunista Cinese (1938). In esso il Presidente Mao Zedong illustra la politica seguita dal Partito nel periodo del Fronte Unito con i nazionalisti del Guomindang (KMT)</p>
@@ -2389,6 +2433,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/inchiesta-movimento-contadino-hunan" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/inchiesta-movimento-contadino-hunan/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nel rapporto, scritto nel 1927, Mao Zedong polemizza con la linea dell'attuale leader del Partito Comunista Cinese, Chen Duxiu, esclusivamente concentrata sul proletariato industriale urbano ed opposta ai contadini, che nel frattempo mostravano segnali insurrezionali o rivoluzionari. In questo testo, quindi, emerge la centralità dei contadini nel pensiero di Mao Zedong.</p>
@@ -2438,6 +2483,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/sulla-contraddizione" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/sulla-contraddizione/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Il seguente testo rappresenta il fondamento filosofico del maoismo. Il saggio, scritto dopo Sulla pratica (1937), mira allo stesso scopo: la correzione del "dogmatismo" all'interno del Partito Comunista Cinese. Nell'analisi della contraddizione, intesa come qualcosa di universale - insita in ogni cosa, Mao esplicita per la prima volta il rapporto tra contraddizioni principali e secondarie.</p>
@@ -2487,6 +2533,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/problemi-strategici-della-guerra-rivoluzionaria" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/problemi-strategici-della-guerra-rivoluzionaria/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Testo prodotto, nel 1936, come bilancio dell'esperienza militare acquisita nel corso della Seconda guerra civile con il Guomindang (KMT) e successivamente utilizzato come materiale per un ciclo di conferenze tenuto all'Accademia dell'Esercito rosso. Nell'opera emergono esplicitamente la teoria della guerriglia contadina e della guerra prolungata.</p>
@@ -2536,6 +2583,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/rapporto-seconda-sessione-plenaria" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/rapporto-seconda-sessione-plenaria/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Rapporto presentato dal Presidente Mao Zedong il 1 marzo 1949, alla sessione del settimo Comitato Centrale del PCC antecedente alla vittoria della guerra rivoluzionaria contro i nazionalisti del Guomindang (KMT). Nel rapporto Mao anticipa la svolta politica che il partito dovrà attuare una volta al potere.</p>
@@ -2582,6 +2630,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/studenti-alleati-proletariato" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/studenti-alleati-proletariato/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opera di riflessione sulla condizione dello studente universitario italiano nel contesto dei movimenti di contestazione del Sessantotto. Il testo espone il punto di vista specifico dell'organizzazione/partito Avanguardia Proletaria Maoista, organismo animato da Sergio Spazzali e Michele Semeraro, emerso dalla disgregazione della Federazione Marxista-Leninista d'Italia (1968).</p>
@@ -2633,6 +2682,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/volantino-congresso-di-fondazione-pcm-l-i" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/volantino-congresso-di-fondazione-pcm-l-i/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Volantino dell'Unione dei Comunisti Italiani (marxisti-leninisti) / Servire il popolo che annuncia l'imminente congresso di fondazione del Partito Comunista (marxista-leninista) Italiano (PC(m-l)I), il 16 aprile 1972. Coloro che ricevono il volantino - nelle intenzioni dell'UCI "Operai, lavoratori e democratici che avete a cuore la causa della fondazione del PC(m-l)I" - sono invitati ad inviare un saluta al congresso tramite l'apposito modulo sul retro.</p>
@@ -2678,6 +2728,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/manifesto-pcudi-breznev" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/manifesto-pcudi-breznev/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Manifesto polemico prodotto dal Partito Comunista Unificato d'Italia di Osvaldo Pesce nel marzo 1978, poco dopo il sequestro di Aldo Moro (16 marzo). Il poster mostra il leader sovietico "Leonida Breznev" come un ricercato latitante ed elenca i suoi "crimini". Questi, oltre il succitato rapimento Moro, includono l'omicidio di Carlo Casalegno e le aggressioni militari contro Cecoslovacchia, Angola e Somalia.</p>
@@ -2735,6 +2786,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/osare-poster-pcdi" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/osare-poster-pcdi/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Manifesto prodotto dal Partito Comunista d'Italia (marxista-leninista) nell'ottobre 1967. Sotto il grande logo del partito si legge l'appello all'internazionalismo di Mao Zedong, proveniente dalla "Dichiarazione in appoggio al popolo del Congo (Leopoldville) contro l'aggressione degli Stati Uniti" del 28 novembre 1964.</p>
@@ -2780,6 +2832,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/mao-tse-tung-guerra-di-popolo" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/mao-tse-tung-guerra-di-popolo/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Traduzione a cura della casa editrice militante Edizioni Oriente della raccolta antologica di citazioni a tema militare del Presidente cinese Mao Zedong "毛主席论人民战争". Segue lo stile delle più famose Citazioni dalle opere del Presidente Mao Tse-tung, meglio conosciuto come Libretto rosso, e ne fornisce una sorta di appendice tematica.</p>
@@ -2826,6 +2879,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/fondazione-pcudi-1977" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/fondazione-pcudi-1977/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Foto dal "Congresso di ricostruzione del Partito Comunista Unificato della classe operaia - Roma, 6-7-8 Maggio 1977", che sancirà la fondazione del Partito Comunista Unificato d'Italia, guidato da Osvaldo Pesce. Confluiscono nel PCUd'I:</p>
@@ -2910,6 +2964,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/proletari-senza-rivoluzione-1" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/proletari-senza-rivoluzione-1/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>"Best-seller" del marxismo-leninismo, il libro è una ricostruzione storica-militante a cura di Renzo Del Carria, delle vicende sociali e politiche (e la lotta di classe) delle classi subalterne italiane dall’unità al dopoguerra.</p>
@@ -2956,6 +3011,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/proletari-senza-rivoluzione-2" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/proletari-senza-rivoluzione-2/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>"Best-seller" del marxismo-leninismo, il libro (secondo volume) è una ricostruzione storica-militante a cura di Renzo Del Carria, delle vicende sociali e politiche (e la lotta di classe) delle classi subalterne italiane dall’unità al dopoguerra.</p>
@@ -3002,6 +3058,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/come-diventare-un-buon-comunista" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/come-diventare-un-buon-comunista/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Prima di essere identificato come capo della "linea nera anti-partito" durante la Rivoluzione culturale, il presidente della Repubblica Popolare Cinese Liu Shaoqi era considerato uno dei "vecchi gloriosi compagni" del Partito Comunista Cinese. Fino alla sua "scomunica", quindi, i filo-cinesi italiani leggono e pubblicano i suoi discorsi e le sue opere, tra cui il seguente volume, una guida all'autoeducazione ideologica dei comunisti cinesi, composto dalla compilazione di una serie di conferenze tenute da Liu nel 1939.</p>
@@ -3058,6 +3115,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/guerra-di-lunga-durata" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/guerra-di-lunga-durata/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Basato su una serie di lezioni tenute a Yan'an nel corso del 1938, il testo vede Mao Zedong, ormai a capo della strategia militare del Partito Comunista Cinese, discutere dell'esperienza accumulata nell'anno precedente, in seguito all'invasione giapponese della Manciuria (1937). La resistenza antigiapponese deve, secondo Mao, trasformarsi in una "Guerra di lunga durata".</p>
@@ -3102,6 +3160,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1968-delegazione-nave-jinsha" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1968-delegazione-nave-jinsha/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Studenti "reduci" dall'occupazione della facoltà di Lettere e Filosofia dell'Università di Trieste sulla nave cinese Jinsha, attraccata all'Arsenale Triestino. Gli studenti, tra cui Dario Visintini - PCd'I (m-l) - e Marina Rossi, posano intorno ad un marinaio cinese e sventolano i loro "Libretti rossi".</p>
@@ -3150,6 +3209,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/pcmli-volantino-contro-rumor" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/pcmli-volantino-contro-rumor/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Volantino curato dal Comitato provinciale di Brindisi del Partito Comunista (marxista-leninista) Italiano, evoluzione dell'Unione dei Comunisti Italiani (marxisti-leninisti) di Aldo Brandirali.</p>
@@ -3196,6 +3256,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/ocml-volantino-anti-rumor" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/ocml-volantino-anti-rumor/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Volantino curato dall'Organizzazione Comunista (marxista-leninista) (detta Fronte Unito dal titolo del suo organo di stampa), scissione del Partito Comunista d'Italia (marxista-leninista) di Fosco Dinucci, guidata da Giuseppe "Beppe" Burgani. Il volantino, pubblicato a Brindisi nel 1973, lamenta l'aumento delle tasse e del costo della vita, benzina in particolare.</p>
@@ -3241,6 +3302,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1968.manifestazione.PCDI" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1968.manifestazione.PCDI/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Militanti del Partito Comunista d'Italia (marxista-leninista) in manifestazione a Milano, 1968. I militanti innalzano cartelloni raffiguranti Iosif Stalin e Mao Zedong.</p>
@@ -3289,6 +3351,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1970-movimento-studentesco-pensierodi-mao" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1970-movimento-studentesco-pensierodi-mao/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Militanti del Movimento Studentesco di Milano, guidato da Mario Capanna, sorreggono uno striscione inneggiante al Pensiero di Mao Tse-tung, Milano, 1970.</p>
@@ -3336,6 +3399,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1968-volantino-pcdi-avola" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1968-volantino-pcdi-avola/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Volantino pubblicato dal Partito Comunista d'Italia (marxista-leninista) contro l'eccidio di Avola (2 dicembre 1968), quando la polizia locale sparò ad altezza uomo su dei contadini che manifestavano contro il caporalato. Nel volantino il partito m-l accusa l'intero arco parlamentare di complicità con i fatti, PCI e PSIUP compresi, in quanto intenderebbero "disarmare la classe operaia".</p>
@@ -3378,6 +3442,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-01" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-01/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale a cura del circolo Lenin di Budrio - n. 1 (1970)</p>
@@ -3419,6 +3484,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-02" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-02/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale a cura del circolo Lenin di Budrio - n. 2 (1970)</p>
@@ -3460,6 +3526,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-02-suppl" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-02-suppl/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, organo del circolo Lenin di Faenza. Supplemento al n. 2 di "Lotta di classe", quindicinale a cura del circolo Lenin di Budrio</p>
@@ -3501,6 +3568,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-03" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-03/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 3 (1970)</p>
@@ -3542,6 +3610,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-04" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-04/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 4</p>
@@ -3583,6 +3652,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-05-06" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-05-06/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 5/6</p>
@@ -3624,6 +3694,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-07-08" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-07-08/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 7/8</p>
@@ -3665,6 +3736,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-09-10" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-09-10/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 9/10</p>
@@ -3706,6 +3778,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-11" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-11/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 11</p>
@@ -3747,6 +3820,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1970-12" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1970-12/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 12</p>
@@ -3788,6 +3862,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-13" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-13/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 13</p>
@@ -3829,6 +3904,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-14" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-14/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 14</p>
@@ -3870,6 +3946,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-15-16" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-15-16/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 15/16</p>
@@ -3911,6 +3988,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-17-18" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-17-18/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 17/18</p>
@@ -3952,6 +4030,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-19-20" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-19-20/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 19/20</p>
@@ -3993,6 +4072,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-21" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-21/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 21</p>
@@ -4034,6 +4114,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-22" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-22/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 22</p>
@@ -4075,6 +4156,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-23" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-23/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 23</p>
@@ -4116,6 +4198,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1971-24-25" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1971-24-25/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 24/25</p>
@@ -4157,6 +4240,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1972-01" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1972-01/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 1/1972</p>
@@ -4198,6 +4282,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1972-02-03" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1972-02-03/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 2/3-1972</p>
@@ -4239,6 +4324,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1972-04-05" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1972-04-05/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 4/5-1972</p>
@@ -4280,6 +4366,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1972-06" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1972-06/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, giornale politico dei comitati degli operai, dei contadini e degli studenti. Quindicinale marxista leninista dei circoli Lenin dell'Emilia Romagna - n. 6/1972</p>
@@ -4321,6 +4408,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/lotta-di-classe-1973-01-02" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/lotta-di-classe-1973-01-02/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Lotta di classe, mensile marxista leninista del circolo Lenin-sedi di Budrio, Bologna, Castenaso - n. 2/3-1973</p>
@@ -4363,6 +4451,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/avanziamo-lungo-la-via" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/avanziamo-lungo-la-via/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo compilato e pubblicato dall'Unione dei Comunisti Italiani (marxisti-leninisti), contenente:</p>
@@ -4427,6 +4516,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/ai-comunisti-ai-lavoratori" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/ai-comunisti-ai-lavoratori/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Documento, a cura del Centro Karl Marx Toscano, incentrato sull'analisi delle elezioni amministrative del 13-14 giugno 1971 e degli esiti del Sessantotto italiano.</p>
@@ -4477,6 +4567,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1968-contro-il-liberalismo" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1968-contro-il-liberalismo/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Breve articolo scritto dal presidente cinese Mao Zedong il 7 settembre 1937, in cui vengono condannate tendenze interne al Partito Comunista Cinese, indicate come liberali, ovvero "nocive in una collettività rivoluzionaria".</p>
@@ -4523,6 +4614,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1969-presentazione-il-comunista" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1969-presentazione-il-comunista/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Articolo scritto dal presidente cinese Mao Zedong, il 4 ottobre 1939, sul primo numero della rivista teorica del Partito Comunista Cinese, Il Comunista. L'editoriale spiega la decisione di avviare la nuova pubblicazione, inserisce tale decisione nel contesto della guerra all'invasione giapponese, delinea i compiti del PCC in tale conflitto.</p>
@@ -4568,6 +4660,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/ramazzotti-1973" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/ramazzotti-1973/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Annuncio pubblicitario per l'Amaro Ramazzotti risalente al 1973, parte della campagna di marketing segnata dallo slogan «Non stupitevi… niente è impossibile per un grande amaro». Insieme a "Mao" fanno parte della campagna i sosia di Richard Nixon, Fidel Castro e del generale israeliano Moshe Dayan.</p>
@@ -4607,6 +4700,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-03" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-03/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Primo numero del mensile "Nuova Unità", rivista marxista-leninista contraria alla politica del Partito Comunista Italiano. Il gruppo curatore della rivista costituirà, tra scissioni e fusioni, il Movimento Marxista-Leninista Italiano (1965) e successivamente il Partito Comunista d'Italia (marxista-leninista) (1966).</p>
@@ -4656,6 +4750,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-04" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-04/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno I, no. 2.</p>
@@ -4717,6 +4812,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-05" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-05/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno I, no. 3</p>
@@ -4781,6 +4877,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-06" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-06/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno I, no. 4.</p>
@@ -4836,6 +4933,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-07-08" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-07-08/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno I, no. 5-6.</p>
@@ -4888,6 +4986,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-09" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-09/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno I, no. 7.</p>
@@ -4940,6 +5039,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-10" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-10/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno I, no. 8.</p>
@@ -4992,6 +5092,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-11" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-11/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno I, no. 9.</p>
@@ -5044,6 +5145,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1964-12" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1964-12/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno I, no. 10.</p>
@@ -5093,6 +5195,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1965-01" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1965-01/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno II, no. 1.</p>
@@ -5145,6 +5248,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/nuova-unita-1965-04" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/nuova-unita-1965-04/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Nuova Unità, anno II, no. 2.</p>
@@ -5197,6 +5301,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1978-iii-congresso-del-partito-comunista-d-italia-m-l" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1978-iii-congresso-del-partito-comunista-d-italia-m-l/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Libro contenente gli atti del III Congresso del Partito Comunista d'Italia (marxista-leninista), tenutosi a Firenze tra il 21 e il 24 gennaio 1978. Il volume contiene:</p>
@@ -5257,6 +5362,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/1985-documenti-del-iv-congresso" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/1985-documenti-del-iv-congresso/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Opuscolo contenente gli atti del IV Congresso del Partito Comunista d'Italia (marxista-leninista), tenutosi a Roma tra il 21 e il 23 gennaio 1984. Il congresso si caratterizza per la sua pubblicità rispetto ai precedenti, permettendo la presenza delle delegazioni del Partito Comunista Italiano, Democrazia Proletaria e delle ambasciate della Repubblica Socialista di Cecoslovacchia e della Repubblica Popolare di Polonia. Il volume contiene:</p>
@@ -5310,6 +5416,7 @@
             <language langcode="ita">italiano</language>
           </langmaterial>
           <dao daotype="derived" href="https://archive.org/details/la-forza-di-essere-comunisti" linktitle="Riproduzione digitale su Internet Archive" />
+          <dao daotype="derived" localtype="iiif-manifest" href="https://iiif.archive.org/iiif/3/la-forza-di-essere-comunisti/manifest.json" linktitle="Manifesto IIIF (Presentation API 3.0)" />
         </did>
         <scopecontent>
           <p>Volume pubblicato in occasione del 65° anniversario della fondazione del Partito Comunista d'Italia (1921) e del 20° anniversario della fondazione del Partito Comunista d'Italia (marxista-leninista) (1966). In esso, il segretario del PCd'I(m-l), Fosco Dinucci, ripercorre gli anni di attività politica del partito, riportando una sorta di autobiografia politica.</p>
