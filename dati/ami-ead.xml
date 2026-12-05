@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ead xmlns="http://ead3.archivists.org/schema/">
   <control>
-    <recordid instanceurl="https://ami-aim.github.io/archivio-maoismo-italiano/dati/ami-ead.xml">AMI</recordid>
+    <recordid instanceurl="https://w3id.org/maoismo-italiano/dati/ami-ead.xml">AMI</recordid>
     <filedesc>
       <titlestmt>
         <titleproper>Archivio del Maoismo Italiano</titleproper>
@@ -31,7 +31,7 @@
       </maintenanceevent>
       <maintenanceevent>
         <eventtype value="derived" />
-        <eventdatetime standarddatetime="2026-12-03">2026-12-03</eventdatetime>
+        <eventdatetime standarddatetime="2026-12-05">2026-12-05</eventdatetime>
         <agenttype value="machine" />
         <agent>scripts/core/ead_export.py</agent>
         <eventdescription>File generato automaticamente da data/dati.xlsx</eventdescription>
@@ -102,7 +102,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0001/">Scheda AMI-0001 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0001/">Scheda AMI-0001 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -152,7 +152,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0002/">Scheda AMI-0002 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0002/">Scheda AMI-0002 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -199,7 +199,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0003/">Scheda AMI-0003 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0003/">Scheda AMI-0003 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -247,7 +247,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0004/">Scheda AMI-0004 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0004/">Scheda AMI-0004 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -296,7 +296,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0005/">Scheda AMI-0005 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0005/">Scheda AMI-0005 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -343,7 +343,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0006/">Scheda AMI-0006 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0006/">Scheda AMI-0006 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -390,7 +390,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0007/">Scheda AMI-0007 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0007/">Scheda AMI-0007 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -434,7 +434,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0008/">Scheda AMI-0008 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0008/">Scheda AMI-0008 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -478,7 +478,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0009/">Scheda AMI-0009 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0009/">Scheda AMI-0009 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -522,7 +522,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0010/">Scheda AMI-0010 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0010/">Scheda AMI-0010 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -573,7 +573,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0011/">Scheda AMI-0011 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0011/">Scheda AMI-0011 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -620,7 +620,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0012/">Scheda AMI-0012 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0012/">Scheda AMI-0012 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -676,7 +676,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0013/">Scheda AMI-0013 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0013/">Scheda AMI-0013 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -731,7 +731,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0014/">Scheda AMI-0014 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0014/">Scheda AMI-0014 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -806,7 +806,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0015/">Scheda AMI-0015 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0015/">Scheda AMI-0015 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -857,7 +857,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0016/">Scheda AMI-0016 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0016/">Scheda AMI-0016 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -919,7 +919,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0017/">Scheda AMI-0017 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0017/">Scheda AMI-0017 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -962,7 +962,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0018/">Scheda AMI-0018 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0018/">Scheda AMI-0018 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1018,7 +1018,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0019/">Scheda AMI-0019 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0019/">Scheda AMI-0019 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1063,7 +1063,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0020/">Scheda AMI-0020 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0020/">Scheda AMI-0020 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1104,7 +1104,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0021/">Scheda AMI-0021 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0021/">Scheda AMI-0021 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1148,7 +1148,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0022/">Scheda AMI-0022 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0022/">Scheda AMI-0022 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1192,7 +1192,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0023/">Scheda AMI-0023 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0023/">Scheda AMI-0023 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1236,7 +1236,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0024/">Scheda AMI-0024 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0024/">Scheda AMI-0024 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1280,7 +1280,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0025/">Scheda AMI-0025 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0025/">Scheda AMI-0025 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1324,7 +1324,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0026/">Scheda AMI-0026 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0026/">Scheda AMI-0026 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1368,7 +1368,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0027/">Scheda AMI-0027 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0027/">Scheda AMI-0027 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1412,7 +1412,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0028/">Scheda AMI-0028 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0028/">Scheda AMI-0028 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1459,7 +1459,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0029/">Scheda AMI-0029 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0029/">Scheda AMI-0029 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1517,7 +1517,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0030/">Scheda AMI-0030 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0030/">Scheda AMI-0030 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1563,7 +1563,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0031/">Scheda AMI-0031 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0031/">Scheda AMI-0031 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1606,7 +1606,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0032/">Scheda AMI-0032 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0032/">Scheda AMI-0032 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1650,7 +1650,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0033/">Scheda AMI-0033 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0033/">Scheda AMI-0033 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1706,7 +1706,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0034/">Scheda AMI-0034 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0034/">Scheda AMI-0034 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1761,7 +1761,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0035/">Scheda AMI-0035 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0035/">Scheda AMI-0035 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1810,7 +1810,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0036/">Scheda AMI-0036 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0036/">Scheda AMI-0036 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1866,7 +1866,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0037/">Scheda AMI-0037 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0037/">Scheda AMI-0037 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1913,7 +1913,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0038/">Scheda AMI-0038 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0038/">Scheda AMI-0038 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -1965,7 +1965,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0039/">Scheda AMI-0039 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0039/">Scheda AMI-0039 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2020,7 +2020,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0040/">Scheda AMI-0040 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0040/">Scheda AMI-0040 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2066,7 +2066,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0041/">Scheda AMI-0041 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0041/">Scheda AMI-0041 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2110,7 +2110,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0042/">Scheda AMI-0042 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0042/">Scheda AMI-0042 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2159,7 +2159,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0043/">Scheda AMI-0043 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0043/">Scheda AMI-0043 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2209,7 +2209,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0044/">Scheda AMI-0044 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0044/">Scheda AMI-0044 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2261,7 +2261,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0045/">Scheda AMI-0045 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0045/">Scheda AMI-0045 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2310,7 +2310,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0046/">Scheda AMI-0046 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0046/">Scheda AMI-0046 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2356,7 +2356,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0047/">Scheda AMI-0047 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0047/">Scheda AMI-0047 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2402,7 +2402,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0048/">Scheda AMI-0048 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0048/">Scheda AMI-0048 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2451,7 +2451,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0049/">Scheda AMI-0049 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0049/">Scheda AMI-0049 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2500,7 +2500,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0050/">Scheda AMI-0050 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0050/">Scheda AMI-0050 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2549,7 +2549,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0051/">Scheda AMI-0051 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0051/">Scheda AMI-0051 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2595,7 +2595,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0052/">Scheda AMI-0052 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0052/">Scheda AMI-0052 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2642,7 +2642,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0053/">Scheda AMI-0053 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0053/">Scheda AMI-0053 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2690,7 +2690,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0054/">Scheda AMI-0054 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0054/">Scheda AMI-0054 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2747,7 +2747,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0055/">Scheda AMI-0055 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0055/">Scheda AMI-0055 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2793,7 +2793,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0056/">Scheda AMI-0056 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0056/">Scheda AMI-0056 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2844,7 +2844,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0057/">Scheda AMI-0057 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0057/">Scheda AMI-0057 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2923,7 +2923,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0058/">Scheda AMI-0058 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0058/">Scheda AMI-0058 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -2969,7 +2969,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0059/">Scheda AMI-0059 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0059/">Scheda AMI-0059 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3016,7 +3016,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0060/">Scheda AMI-0060 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0060/">Scheda AMI-0060 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3071,7 +3071,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0061/">Scheda AMI-0061 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0061/">Scheda AMI-0061 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3112,7 +3112,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0062/">Scheda AMI-0062 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0062/">Scheda AMI-0062 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3161,7 +3161,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0063/">Scheda AMI-0063 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0063/">Scheda AMI-0063 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3205,7 +3205,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0064/">Scheda AMI-0064 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0064/">Scheda AMI-0064 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3250,7 +3250,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0065/">Scheda AMI-0065 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0065/">Scheda AMI-0065 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3298,7 +3298,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0066/">Scheda AMI-0066 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0066/">Scheda AMI-0066 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3346,7 +3346,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0067/">Scheda AMI-0067 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0067/">Scheda AMI-0067 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3387,7 +3387,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0068/">Scheda AMI-0068 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0068/">Scheda AMI-0068 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3428,7 +3428,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0069/">Scheda AMI-0069 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0069/">Scheda AMI-0069 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3469,7 +3469,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0070/">Scheda AMI-0070 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0070/">Scheda AMI-0070 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3510,7 +3510,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0071/">Scheda AMI-0071 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0071/">Scheda AMI-0071 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3551,7 +3551,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0072/">Scheda AMI-0072 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0072/">Scheda AMI-0072 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3592,7 +3592,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0073/">Scheda AMI-0073 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0073/">Scheda AMI-0073 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3633,7 +3633,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0074/">Scheda AMI-0074 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0074/">Scheda AMI-0074 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3674,7 +3674,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0075/">Scheda AMI-0075 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0075/">Scheda AMI-0075 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3715,7 +3715,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0076/">Scheda AMI-0076 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0076/">Scheda AMI-0076 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3756,7 +3756,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0077/">Scheda AMI-0077 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0077/">Scheda AMI-0077 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3797,7 +3797,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0078/">Scheda AMI-0078 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0078/">Scheda AMI-0078 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3838,7 +3838,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0079/">Scheda AMI-0079 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0079/">Scheda AMI-0079 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3879,7 +3879,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0080/">Scheda AMI-0080 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0080/">Scheda AMI-0080 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3920,7 +3920,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0081/">Scheda AMI-0081 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0081/">Scheda AMI-0081 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -3961,7 +3961,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0082/">Scheda AMI-0082 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0082/">Scheda AMI-0082 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4002,7 +4002,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0083/">Scheda AMI-0083 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0083/">Scheda AMI-0083 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4043,7 +4043,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0084/">Scheda AMI-0084 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0084/">Scheda AMI-0084 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4084,7 +4084,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0085/">Scheda AMI-0085 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0085/">Scheda AMI-0085 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4125,7 +4125,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0086/">Scheda AMI-0086 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0086/">Scheda AMI-0086 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4166,7 +4166,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0087/">Scheda AMI-0087 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0087/">Scheda AMI-0087 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4207,7 +4207,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0088/">Scheda AMI-0088 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0088/">Scheda AMI-0088 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4248,7 +4248,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0089/">Scheda AMI-0089 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0089/">Scheda AMI-0089 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4289,7 +4289,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0090/">Scheda AMI-0090 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0090/">Scheda AMI-0090 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4330,7 +4330,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0091/">Scheda AMI-0091 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0091/">Scheda AMI-0091 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4379,7 +4379,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0092/">Scheda AMI-0092 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0092/">Scheda AMI-0092 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4438,7 +4438,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0093/">Scheda AMI-0093 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0093/">Scheda AMI-0093 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4490,7 +4490,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0094/">Scheda AMI-0094 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0094/">Scheda AMI-0094 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4537,7 +4537,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0095/">Scheda AMI-0095 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0095/">Scheda AMI-0095 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4577,7 +4577,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0096/">Scheda AMI-0096 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0096/">Scheda AMI-0096 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4620,7 +4620,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0097/">Scheda AMI-0097 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0097/">Scheda AMI-0097 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4669,7 +4669,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0098/">Scheda AMI-0098 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0098/">Scheda AMI-0098 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4730,7 +4730,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0099/">Scheda AMI-0099 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0099/">Scheda AMI-0099 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4794,7 +4794,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0100/">Scheda AMI-0100 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0100/">Scheda AMI-0100 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4849,7 +4849,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0101/">Scheda AMI-0101 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0101/">Scheda AMI-0101 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4901,7 +4901,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0102/">Scheda AMI-0102 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0102/">Scheda AMI-0102 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -4953,7 +4953,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0103/">Scheda AMI-0103 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0103/">Scheda AMI-0103 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -5005,7 +5005,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0104/">Scheda AMI-0104 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0104/">Scheda AMI-0104 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -5057,7 +5057,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0105/">Scheda AMI-0105 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0105/">Scheda AMI-0105 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -5106,7 +5106,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0106/">Scheda AMI-0106 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0106/">Scheda AMI-0106 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -5158,7 +5158,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0107/">Scheda AMI-0107 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0107/">Scheda AMI-0107 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -5216,7 +5216,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0108/">Scheda AMI-0108 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0108/">Scheda AMI-0108 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -5275,7 +5275,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0109/">Scheda AMI-0109 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0109/">Scheda AMI-0109 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>
@@ -5323,7 +5323,7 @@
         </acqinfo>
         <otherfindaid>
           <p>
-            <ref href="https://ami-aim.github.io/archivio-maoismo-italiano/documenti/AMI-0110/">Scheda AMI-0110 nel catalogo AMI</ref>
+            <ref href="https://w3id.org/maoismo-italiano/documenti/AMI-0110/">Scheda AMI-0110 nel catalogo AMI</ref>
           </p>
         </otherfindaid>
         <controlaccess>

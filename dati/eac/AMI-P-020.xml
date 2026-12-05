@@ -12,7 +12,7 @@
       </maintenanceEvent>
       <maintenanceEvent maintenanceEventType="derived">
         <agent agentType="machine">scripts/core/ead_export.py</agent>
-        <eventDateTime standardDateTime="2026-12-03">2026-12-03</eventDateTime>
+        <eventDateTime standardDateTime="2026-12-05">2026-12-05</eventDateTime>
       </maintenanceEvent>
     </maintenanceHistory>
     <conventionDeclaration>
@@ -41,7 +41,7 @@
     </description>
     <relations>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-013.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-013.xml">
           <part>Partito Comunista d'Italia (marxista-leninista)</part>
         </targetEntity>
         <date standardDate="1966">1966</date>
@@ -51,7 +51,7 @@
         </descriptiveNote>
       </relation>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-003.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-003.xml">
           <part>Edizioni Oriente</part>
         </targetEntity>
         <dateRange>

@@ -12,7 +12,7 @@
       </maintenanceEvent>
       <maintenanceEvent maintenanceEventType="derived">
         <agent agentType="machine">scripts/core/ead_export.py</agent>
-        <eventDateTime standardDateTime="2026-12-03">2026-12-03</eventDateTime>
+        <eventDateTime standardDateTime="2026-12-05">2026-12-05</eventDateTime>
       </maintenanceEvent>
     </maintenanceHistory>
     <conventionDeclaration>
@@ -43,7 +43,7 @@
     </description>
     <relations>
       <relation>
-        <targetEntity targetType="person" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-P-001.xml">
+        <targetEntity targetType="person" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-P-001.xml">
           <part>Mao Zedong</part>
         </targetEntity>
         <dateRange>
@@ -56,7 +56,7 @@
         </descriptiveNote>
       </relation>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-015.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-015.xml">
           <part>Partito Comunista Cinese</part>
         </targetEntity>
         <relationType>gerarchica</relationType>

@@ -12,7 +12,7 @@
       </maintenanceEvent>
       <maintenanceEvent maintenanceEventType="derived">
         <agent agentType="machine">scripts/core/ead_export.py</agent>
-        <eventDateTime standardDateTime="2026-12-03">2026-12-03</eventDateTime>
+        <eventDateTime standardDateTime="2026-12-05">2026-12-05</eventDateTime>
       </maintenanceEvent>
     </maintenanceHistory>
     <conventionDeclaration>
@@ -46,7 +46,7 @@
     </description>
     <relations>
       <relation>
-        <targetEntity targetType="person" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-P-003.xml">
+        <targetEntity targetType="person" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-P-003.xml">
           <part>Osvaldo Pesce</part>
         </targetEntity>
         <dateRange>
@@ -59,7 +59,7 @@
         </descriptiveNote>
       </relation>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-026.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-026.xml">
           <part>Organizzazione dei Comunisti (marxisti-leninisti) d'Italia</part>
         </targetEntity>
         <date standardDate="1977">1977</date>
@@ -69,7 +69,7 @@
         </descriptiveNote>
       </relation>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-024.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-024.xml">
           <part>Organizzazione Comunista (marxista-leninista) - Fronte Unito</part>
         </targetEntity>
         <date standardDate="1977">1977</date>
@@ -79,7 +79,7 @@
         </descriptiveNote>
       </relation>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-027.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-027.xml">
           <part>Partito Comunista (marxista-leninista) d'Italia - Lotta di lunga durata</part>
         </targetEntity>
         <date standardDate="1977">1977</date>
@@ -89,7 +89,7 @@
         </descriptiveNote>
       </relation>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-028.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-028.xml">
           <part>Partito Comunista Marxista-Leninista-Maoista Italiano</part>
         </targetEntity>
         <date standardDate="1977">1977</date>

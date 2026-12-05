@@ -12,7 +12,7 @@
       </maintenanceEvent>
       <maintenanceEvent maintenanceEventType="derived">
         <agent agentType="machine">scripts/core/ead_export.py</agent>
-        <eventDateTime standardDateTime="2026-12-03">2026-12-03</eventDateTime>
+        <eventDateTime standardDateTime="2026-12-05">2026-12-05</eventDateTime>
       </maintenanceEvent>
     </maintenanceHistory>
     <conventionDeclaration>
@@ -37,7 +37,7 @@
     </description>
     <relations>
       <relation>
-        <targetEntity targetType="corporateBody" valueURI="https://ami-aim.github.io/archivio-maoismo-italiano/dati/eac/AMI-O-001.xml">
+        <targetEntity targetType="corporateBody" valueURI="https://w3id.org/maoismo-italiano/dati/eac/AMI-O-001.xml">
           <part>Associazione Italia-Cina</part>
         </targetEntity>
         <dateRange>
