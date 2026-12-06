@@ -65,9 +65,22 @@ jobs:
       - name: Build and check site
         run: python scripts/pipeline.py
 
+      # Ultimo deploy (ramo gh-pages), letto PRIMA di pubblicare: serve a
+      # IndexNow per sapere quali pagine sono cambiate. Se manca, si segnala tutto.
+      - name: Fetch previous deploy
+        run: git fetch --no-tags --depth=1 origin gh-pages:refs/remotes/origin/gh-pages || true
+
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./site
           publish_branch: gh-pages
+
+      # Segnala a Bing e agli altri motori IndexNow le pagine nuove, cambiate o
+      # eliminate (scripts/indexnow.py, CONVENZIONI.md §25). Un errore qui non
+      # annulla la pubblicazione, gia' avvenuta.
+      - name: Notify search engines (IndexNow)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python scripts/indexnow.py

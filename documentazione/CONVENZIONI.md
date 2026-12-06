@@ -367,8 +367,8 @@ del sito (navigazione, sitemap, JSON-LD, Open Graph) usa sempre `site_url`.
 L'identificativo è `https://w3id.org/maoismo-italiano/`. Rimanda al sito con un
 302 e mantiene il resto del percorso, quindi
 `https://w3id.org/maoismo-italiano/documenti/AMI-0001/` porta alla scheda.
-Il file di regole inviato a w3id è conservato in
-`documentazione/w3id/ids/maoismo-italiano/.htaccess`.
+Il file di regole è nel repository di w3id, `ids/maoismo-italiano/.htaccess`
+(pull request perma-id/w3id.org#7377, accettata a dic. 2026).
 
 Per attivarlo, **solo dopo** che la pull request su
 github.com/perma-id/w3id.org è stata accettata e il reindirizzamento funziona:
@@ -399,3 +399,46 @@ Trascrizione Internet Archive non ha immagini e risponde con un errore
 (`TIPI_SENZA_IMMAGINI`). Verificato a dic. 2026 su tutti i 110 item del
 Catalogo. I dati di prova del golden test non hanno link a Internet Archive:
 il link nella scheda lo controlla `tests/test_iiif.py`.
+
+## 23. Elemento Wikidata dell'archivio (dic. 2026)
+L'AMI è su Wikidata come Q142389006. Il sito lo collega con `extra.ami_wikidata`
+in `mkdocs.yml`: `sameAs` nel JSON-LD WebSite della home e nella `Collection`
+(`isPartOf`) di ogni scheda documento (`core/schema_generator.py`,
+`tests/test_wikidata.py`). Per cambiarlo o toglierlo basta quella riga.
+
+Una modifica che cambia le schede documento ma non i dati della riga va
+accompagnata da un aumento di `SCHEDA_TEMPLATE_VERSION` in `core/schede.py`:
+altrimenti la cache locale riusa le schede vecchie. Il golden test non se ne
+accorge, perché rigenera sempre da zero.
+
+## 24. File preparatori fuori dal repository (dic. 2026)
+Piani, bozze, materiali inviati a servizi esterni e documenti di lavoro restano
+sul disco ma non nel repository: sono elencati nella sezione 9 di
+`.gitignore` (`plans/`, `documentazione/w3id/`, `documentazione/wikidata.md`,
+`DESIGN.md`). Un nuovo file di questo tipo va aggiunto lì. Il Launcher
+pubblica solo i percorsi di `PERCORSI_PUBBLICATI`.
+
+## 25. Motori di ricerca: radice del dominio e IndexNow (dic. 2026)
+I motori di ricerca leggono `robots.txt` solo alla radice del dominio:
+`site/robots.txt` del progetto (sotto `/archivio-maoismo-italiano/`) viene
+ignorato, e con esso la sitemap che dichiara. Per questo esiste un secondo
+repository, **AMI-AIM/ami-aim.github.io** (GitHub Pages, ramo `main`), con:
+- `robots.txt`: dichiara `.../archivio-maoismo-italiano/sitemap.xml`;
+- `index.html`: rimanda all'archivio (prima la radice dava 404);
+- `032ef118deb3cc7d7aac782d3cf4a6b7.txt`: chiave IndexNow. Alla radice vale
+  per tutto il dominio; è pubblica per definizione.
+
+**IndexNow** (Bing, e attraverso Bing DuckDuckGo, Ecosia e altri; Yandex,
+Seznam, Naver). Dopo ogni deploy, `scripts/indexnow.py` confronta `site/` con
+il deploy precedente (ramo `gh-pages`, letto prima del push) e segnala le
+pagine nuove, cambiate o eliminate. La data «aggiornato il …» del piè di
+pagina cambia a ogni build e viene ignorata. Attende che la prima pagina sia
+online nella versione nuova, poi invia. Un errore non annulla la pubblicazione
+(`continue-on-error`) e compare come avviso nel riepilogo di GitHub Actions.
+Google non aderisce a IndexNow: per Google valgono la sitemap e Search Console.
+Prima segnalazione completa (176 pagine): 06/12/2026, risposta 202.
+
+Se si cambia la chiave, va cambiata in entrambi i repository (`CHIAVE` in
+`scripts/indexnow.py` e il file alla radice). Se il footer cambia la frase
+«aggiornato il», va aggiornata `_DATA_AGGIORNAMENTO` in `scripts/indexnow.py`,
+altrimenti ogni pubblicazione segnala tutte le pagine.

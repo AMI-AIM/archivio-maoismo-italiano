@@ -100,3 +100,15 @@ coverage.xml
 .riepilogo-build.json
 # Registri delle esecuzioni del Launcher (scripts/core/interfaccia.py)
 log/
+
+# ----------------------------------------------
+# 9. File preparatori (restano sul disco, non nel repository)
+# ----------------------------------------------
+# Piani e bozze di lavoro
+plans/
+# Copia dei file inviati a w3id.org (la versione ufficiale e' su w3id)
+documentazione/w3id/
+# Istruzioni ed elenchi per Wikidata (il funzionamento: CONVENZIONI.md, §23)
+documentazione/wikidata.md
+# Sistema grafico (riferimento di lavoro)
+DESIGN.md

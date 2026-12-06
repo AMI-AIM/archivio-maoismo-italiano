@@ -68,7 +68,7 @@ extra:
   # si usa site_url. Va impostato a "https://w3id.org/maoismo-italiano/" SOLO
   # quando quel reindirizzamento funziona (documentazione/CONVENZIONI.md, §21).
   ami_permalink: "https://w3id.org/maoismo-italiano/"
-  # Elemento Wikidata dell'archivio (documentazione/wikidata.md): sameAs nel
+  # Elemento Wikidata dell'archivio (CONVENZIONI.md, §23): sameAs nel
   # JSON-LD della home e delle schede. Vuoto = nessun collegamento.
   ami_wikidata: "Q142389006"
 

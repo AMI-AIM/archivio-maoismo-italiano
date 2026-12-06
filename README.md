@@ -91,8 +91,7 @@ pubblicazione automatica in `.github/workflows/deploy.yml`.
 A ogni pubblicazione i fogli di `dati.xlsx` vengono esportati anche in
 `data/export/*.csv`, così la cronologia di ogni scheda è consultabile su GitHub.
 Le convenzioni tecniche del codice — incluso il registro dei debiti noti —
-sono documentate in `documentazione/CONVENZIONI.md`; il sistema grafico del
-sito in `DESIGN.md`.
+sono documentate in `documentazione/CONVENZIONI.md`.
 
 ## Gestione del sito: il Launcher
 

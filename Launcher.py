@@ -76,7 +76,7 @@ PERCORSI_PUBBLICATI = [
     ".github", ".gitignore", ".gitattributes", ".nojekyll", ".python-version",
     "assets", "data", "overrides", "scripts",
     "mkdocs.yml", "requirements.txt", "requirements.lock", "Launcher.py",
-    "README.md", "LICENSE", "DESIGN.md", "documentazione", "tests",
+    "README.md", "LICENSE", "documentazione", "tests",
 ]
 
 # Interfaccia a terminale; main() la ricrea con --dettagli se richiesto.
